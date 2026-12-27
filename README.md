@@ -24,7 +24,7 @@ Sauf mention contraire, ce dépôt est sous licence **Creative Commons Attributi
 | Élément | Source | Licence |
 | --- | --- | --- |
 | Nerfs, coccyx, vaisseaux complétés | [Z-Anatomy](https://github.com/LluisV/Z-Anatomy), The libre 3D atlas of anatomy : Gauthier Kervyn et contributeurs, d'après BodyParts3D ; application de Lluís Vinent | CC BY-SA 4.0 |
-| Os, muscles, organes, vaisseaux | [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html), © The Database Center for Life Science | CC BY 4.0 |
+| Os, muscles, organes, vaisseaux | [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html), © The Database Center for Life Science licensed under CC Attribution 4.0 International | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Cœur féminin | [3D Reference Organ for Heart, Female v1.3](https://doi.org/10.48539/HBM449.SHRV.225), Kristen Browne et Heidi Schlehlein, Human Reference Atlas | CC BY 4.0 |
 | Liens entre muscles et nerfs | [Foundational Model of Anatomy](https://github.com/uw-sig/FMA), University of Washington | CC BY 4.0 |
 | Three.js et ses modules (`vendor/`) | [three.js](https://github.com/mrdoob/three.js) ; fflate, Arjun Barrett | MIT |
