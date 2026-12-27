@@ -1,0 +1,16 @@
+export const heartNames = {
+  VH_F_interventricular_septum: 'Septum interventriculaire',
+  VH_F_left_cardiac_atrium: 'Atrium gauche',
+  VH_F_left_ventricle: 'Ventricule gauche',
+  VH_F_right_cardiac_atrium: 'Atrium droit',
+  VH_F_right_ventricle: 'Ventricule droit',
+  VH_F_papillary_muscle_of_heart_ant: 'Muscle papillaire antérieur du ventricule droit',
+  VH_F_papillary_muscle_of_heart_antlat: 'Muscle papillaire antérieur du ventricule gauche',
+  VH_F_papillary_muscle_of_heart_med: 'Muscle papillaire septal du ventricule droit',
+  VH_F_papillary_muscle_of_heart_pos: 'Muscle papillaire postérieur du ventricule droit',
+  VH_F_papillary_muscle_of_heart_posmed: 'Muscle papillaire postérieur du ventricule gauche',
+  VH_F_aortic_valve: 'Valve aortique',
+  VH_F_pulmonary_valve: 'Valve pulmonaire',
+  VH_F_mitral_valve: 'Valve mitrale',
+  VH_F_tricuspid_valve: 'Valve tricuspide',
+};

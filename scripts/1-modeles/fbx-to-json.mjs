@@ -1,0 +1,12 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import * as THREE from 'three';
+import { FBXLoader } from './vendor/loaders/FBXLoader.js';
+THREE.TextureLoader.prototype.load = () => new THREE.Texture();
+const b = await readFile(process.argv[2]);
+const m = new FBXLoader().parse(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength), ''); m.updateMatrixWorld(true);
+const out = [];
+m.traverse(o => { if (!o.isMesh) return; const p = o.geometry.attributes.position; if (p.count < 60) return;
+  const g = o.geometry.clone(); g.applyMatrix4(o.matrixWorld); g.computeBoundingBox(); const q = g.attributes.position.array;
+  out.push({ name: o.name, n: p.count, min: g.boundingBox.min.toArray(), max: g.boundingBox.max.toArray(), i: g.index ? Array.from(g.index.array) : null, p: Array.from(q, v => +v.toFixed(5)) }); });
+await writeFile(process.argv[3], JSON.stringify(out));
+console.log(out.length, 'objets');

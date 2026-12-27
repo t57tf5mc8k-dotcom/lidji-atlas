@@ -1,0 +1,5655 @@
+[
+  {
+    "id": "FMA24474",
+    "name": "right femur",
+    "label": "Fémur · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3365"
+    ]
+  },
+  {
+    "id": "FMA24475",
+    "name": "left femur",
+    "label": "Fémur · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3259"
+    ]
+  },
+  {
+    "id": "FMA23130",
+    "name": "right humerus",
+    "label": "Humérus · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3368"
+    ]
+  },
+  {
+    "id": "FMA23131",
+    "name": "left humerus",
+    "label": "Humérus · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3262"
+    ]
+  },
+  {
+    "id": "FMA24477",
+    "name": "right tibia",
+    "label": "Tibia · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3387"
+    ]
+  },
+  {
+    "id": "FMA24478",
+    "name": "left tibia",
+    "label": "Tibia · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3282"
+    ]
+  },
+  {
+    "id": "FMA24480",
+    "name": "right fibula",
+    "label": "Fibula · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3366"
+    ]
+  },
+  {
+    "id": "FMA24481",
+    "name": "left fibula",
+    "label": "Fibula · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3260"
+    ]
+  },
+  {
+    "id": "FMA23464",
+    "name": "right radius",
+    "label": "Radius · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3349"
+    ]
+  },
+  {
+    "id": "FMA23465",
+    "name": "left radius",
+    "label": "Radius · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3277"
+    ]
+  },
+  {
+    "id": "FMA23467",
+    "name": "right ulna",
+    "label": "Ulna · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3391"
+    ]
+  },
+  {
+    "id": "FMA23468",
+    "name": "left ulna",
+    "label": "Ulna · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3286"
+    ]
+  },
+  {
+    "id": "FMA16586",
+    "name": "right hip bone",
+    "label": "Os coxal · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3152"
+    ]
+  },
+  {
+    "id": "FMA16587",
+    "name": "left hip bone",
+    "label": "Os coxal · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3288"
+    ]
+  },
+  {
+    "id": "FMA13395",
+    "name": "right scapula",
+    "label": "Scapula · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3384"
+    ]
+  },
+  {
+    "id": "FMA13396",
+    "name": "left scapula",
+    "label": "Scapula · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3279"
+    ]
+  },
+  {
+    "id": "FMA13322",
+    "name": "right clavicle",
+    "label": "Clavicule · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3362"
+    ]
+  },
+  {
+    "id": "FMA13323",
+    "name": "left clavicle",
+    "label": "Clavicule · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3237"
+    ]
+  },
+  {
+    "id": "FMA24486",
+    "name": "right patella",
+    "label": "Patella · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3381"
+    ]
+  },
+  {
+    "id": "FMA24487",
+    "name": "left patella",
+    "label": "Patella · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3275"
+    ]
+  },
+  {
+    "id": "FMA52788",
+    "name": "right parietal bone",
+    "label": "Os pariétal · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3380"
+    ]
+  },
+  {
+    "id": "FMA52789",
+    "name": "left parietal bone",
+    "label": "Os pariétal · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3274"
+    ]
+  },
+  {
+    "id": "FMA52738",
+    "name": "right temporal bone",
+    "label": "Os temporal · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3386"
+    ]
+  },
+  {
+    "id": "FMA52739",
+    "name": "left temporal bone",
+    "label": "Os temporal · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3281"
+    ]
+  },
+  {
+    "id": "FMA53649",
+    "name": "right maxilla",
+    "label": "Maxillaire · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3375"
+    ]
+  },
+  {
+    "id": "FMA53650",
+    "name": "left maxilla",
+    "label": "Maxillaire · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3269"
+    ]
+  },
+  {
+    "id": "FMA53647",
+    "name": "right nasal bone",
+    "label": "Os nasal · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3378"
+    ]
+  },
+  {
+    "id": "FMA53648",
+    "name": "left nasal bone",
+    "label": "Os nasal · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3272"
+    ]
+  },
+  {
+    "id": "FMA52892",
+    "name": "right zygomatic bone",
+    "label": "Os zygomatique · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3392"
+    ]
+  },
+  {
+    "id": "FMA52893",
+    "name": "left zygomatic bone",
+    "label": "Os zygomatique · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3287"
+    ]
+  },
+  {
+    "id": "FMA53645",
+    "name": "right lacrimal bone",
+    "label": "Os lacrymal · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3371"
+    ]
+  },
+  {
+    "id": "FMA53646",
+    "name": "left lacrimal bone",
+    "label": "Os lacrymal · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3265"
+    ]
+  },
+  {
+    "id": "FMA53655",
+    "name": "right palatine bone",
+    "label": "Os palatin · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3379"
+    ]
+  },
+  {
+    "id": "FMA53656",
+    "name": "left palatine bone",
+    "label": "Os palatin · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3273"
+    ]
+  },
+  {
+    "id": "FMA54737",
+    "name": "right inferior nasal concha",
+    "label": "Cornet nasal inférieur · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3369"
+    ]
+  },
+  {
+    "id": "FMA54738",
+    "name": "left inferior nasal concha",
+    "label": "Cornet nasal inférieur · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3263"
+    ]
+  },
+  {
+    "id": "FMA7485",
+    "name": "sternum",
+    "label": "Sternum",
+    "layer": "bones",
+    "files": [
+      "FJ3153",
+      "FJ3178",
+      "FJ3290"
+    ]
+  },
+  {
+    "id": "FMA16202",
+    "name": "sacrum",
+    "label": "Sacrum",
+    "layer": "bones",
+    "files": [
+      "FJ3393"
+    ]
+  },
+  {
+    "id": "FMA52748",
+    "name": "mandible",
+    "label": "Mandibule",
+    "layer": "bones",
+    "files": [
+      "FJ3289"
+    ]
+  },
+  {
+    "id": "FMA52734",
+    "name": "frontal bone",
+    "label": "Os frontal",
+    "layer": "bones",
+    "files": [
+      "FJ3200"
+    ]
+  },
+  {
+    "id": "FMA52735",
+    "name": "occipital bone",
+    "label": "Os occipital",
+    "layer": "bones",
+    "files": [
+      "FJ3309"
+    ]
+  },
+  {
+    "id": "FMA52736",
+    "name": "sphenoid bone",
+    "label": "Os sphénoïde",
+    "layer": "bones",
+    "files": [
+      "FJ3394"
+    ]
+  },
+  {
+    "id": "FMA12519",
+    "name": "atlas",
+    "label": "Atlas (C1)",
+    "layer": "bones",
+    "files": [
+      "FJ3176"
+    ]
+  },
+  {
+    "id": "FMA12520",
+    "name": "axis",
+    "label": "Axis (C2)",
+    "layer": "bones",
+    "files": [
+      "FJ3177"
+    ]
+  },
+  {
+    "id": "FMA52740",
+    "name": "ethmoid",
+    "label": "Os ethmoïde",
+    "layer": "bones",
+    "files": [
+      "FJ3199"
+    ]
+  },
+  {
+    "id": "FMA9710",
+    "name": "vomer",
+    "label": "Vomer",
+    "layer": "bones",
+    "files": [
+      "FJ3395"
+    ]
+  },
+  {
+    "id": "FMA52749",
+    "name": "hyoid bone",
+    "label": "Os hyoïde",
+    "layer": "bones",
+    "files": [
+      "FJ2772",
+      "FJ3201"
+    ]
+  },
+  {
+    "id": "FMA7857",
+    "name": "right first rib",
+    "label": "Côte 1 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3334"
+    ]
+  },
+  {
+    "id": "FMA7987",
+    "name": "left first rib",
+    "label": "Côte 1 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3228"
+    ]
+  },
+  {
+    "id": "FMA7882",
+    "name": "right second rib",
+    "label": "Côte 2 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3336"
+    ]
+  },
+  {
+    "id": "FMA8012",
+    "name": "left second rib",
+    "label": "Côte 2 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3229"
+    ]
+  },
+  {
+    "id": "FMA7909",
+    "name": "right third rib",
+    "label": "Côte 3 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3338"
+    ]
+  },
+  {
+    "id": "FMA8039",
+    "name": "left third rib",
+    "label": "Côte 3 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3230"
+    ]
+  },
+  {
+    "id": "FMA7957",
+    "name": "right fourth rib",
+    "label": "Côte 4 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3340"
+    ]
+  },
+  {
+    "id": "FMA8148",
+    "name": "left fourth rib",
+    "label": "Côte 4 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3231"
+    ]
+  },
+  {
+    "id": "FMA8066",
+    "name": "right fifth rib",
+    "label": "Côte 5 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3342"
+    ]
+  },
+  {
+    "id": "FMA8093",
+    "name": "left fifth rib",
+    "label": "Côte 5 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3232"
+    ]
+  },
+  {
+    "id": "FMA8175",
+    "name": "right sixth rib",
+    "label": "Côte 6 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3344"
+    ]
+  },
+  {
+    "id": "FMA8202",
+    "name": "left sixth rib",
+    "label": "Côte 6 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3233"
+    ]
+  },
+  {
+    "id": "FMA8229",
+    "name": "right seventh rib",
+    "label": "Côte 7 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3346"
+    ]
+  },
+  {
+    "id": "FMA8256",
+    "name": "left seventh rib",
+    "label": "Côte 7 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3234"
+    ]
+  },
+  {
+    "id": "FMA8283",
+    "name": "right eighth rib",
+    "label": "Côte 8 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3347"
+    ]
+  },
+  {
+    "id": "FMA8310",
+    "name": "left eighth rib",
+    "label": "Côte 8 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3235"
+    ]
+  },
+  {
+    "id": "FMA8364",
+    "name": "right ninth rib",
+    "label": "Côte 9 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3348"
+    ]
+  },
+  {
+    "id": "FMA8391",
+    "name": "left ninth rib",
+    "label": "Côte 9 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3236"
+    ]
+  },
+  {
+    "id": "FMA8445",
+    "name": "right tenth rib",
+    "label": "Côte 10 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3330"
+    ]
+  },
+  {
+    "id": "FMA8472",
+    "name": "left tenth rib",
+    "label": "Côte 10 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3225"
+    ]
+  },
+  {
+    "id": "FMA8531",
+    "name": "right eleventh rib",
+    "label": "Côte 11 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3331"
+    ]
+  },
+  {
+    "id": "FMA8532",
+    "name": "left eleventh rib",
+    "label": "Côte 11 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3226"
+    ]
+  },
+  {
+    "id": "FMA8533",
+    "name": "right twelfth rib",
+    "label": "Côte 12 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3332"
+    ]
+  },
+  {
+    "id": "FMA8534",
+    "name": "left twelfth rib",
+    "label": "Côte 12 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3227"
+    ]
+  },
+  {
+    "id": "FMA12521",
+    "name": "third cervical vertebra",
+    "label": "Vertèbre C3",
+    "layer": "bones",
+    "files": [
+      "FJ3161"
+    ]
+  },
+  {
+    "id": "FMA12522",
+    "name": "fourth cervical vertebra",
+    "label": "Vertèbre C4",
+    "layer": "bones",
+    "files": [
+      "FJ3164"
+    ]
+  },
+  {
+    "id": "FMA12523",
+    "name": "fifth cervical vertebra",
+    "label": "Vertèbre C5",
+    "layer": "bones",
+    "files": [
+      "FJ3167"
+    ]
+  },
+  {
+    "id": "FMA12524",
+    "name": "sixth cervical vertebra",
+    "label": "Vertèbre C6",
+    "layer": "bones",
+    "files": [
+      "FJ3170"
+    ]
+  },
+  {
+    "id": "FMA12525",
+    "name": "seventh cervical vertebra",
+    "label": "Vertèbre C7",
+    "layer": "bones",
+    "files": [
+      "FJ3172"
+    ]
+  },
+  {
+    "id": "FMA9165",
+    "name": "first thoracic vertebra",
+    "label": "Vertèbre T1",
+    "layer": "bones",
+    "files": [
+      "FJ3158"
+    ]
+  },
+  {
+    "id": "FMA9187",
+    "name": "second thoracic vertebra",
+    "label": "Vertèbre T2",
+    "layer": "bones",
+    "files": [
+      "FJ3160"
+    ]
+  },
+  {
+    "id": "FMA9209",
+    "name": "third thoracic vertebra",
+    "label": "Vertèbre T3",
+    "layer": "bones",
+    "files": [
+      "FJ3163"
+    ]
+  },
+  {
+    "id": "FMA9248",
+    "name": "fourth thoracic vertebra",
+    "label": "Vertèbre T4",
+    "layer": "bones",
+    "files": [
+      "FJ3166"
+    ]
+  },
+  {
+    "id": "FMA9922",
+    "name": "fifth thoracic vertebra",
+    "label": "Vertèbre T5",
+    "layer": "bones",
+    "files": [
+      "FJ3169"
+    ]
+  },
+  {
+    "id": "FMA9945",
+    "name": "sixth thoracic vertebra",
+    "label": "Vertèbre T6",
+    "layer": "bones",
+    "files": [
+      "FJ3171"
+    ]
+  },
+  {
+    "id": "FMA9968",
+    "name": "seventh thoracic vertebra",
+    "label": "Vertèbre T7",
+    "layer": "bones",
+    "files": [
+      "FJ3173"
+    ]
+  },
+  {
+    "id": "FMA9991",
+    "name": "eighth thoracic vertebra",
+    "label": "Vertèbre T8",
+    "layer": "bones",
+    "files": [
+      "FJ3174"
+    ]
+  },
+  {
+    "id": "FMA10014",
+    "name": "ninth thoracic vertebra",
+    "label": "Vertèbre T9",
+    "layer": "bones",
+    "files": [
+      "FJ3175"
+    ]
+  },
+  {
+    "id": "FMA10037",
+    "name": "tenth thoracic vertebra",
+    "label": "Vertèbre T10",
+    "layer": "bones",
+    "files": [
+      "FJ3154"
+    ]
+  },
+  {
+    "id": "FMA10059",
+    "name": "eleventh thoracic vertebra",
+    "label": "Vertèbre T11",
+    "layer": "bones",
+    "files": [
+      "FJ3155"
+    ]
+  },
+  {
+    "id": "FMA10081",
+    "name": "twelfth thoracic vertebra",
+    "label": "Vertèbre T12",
+    "layer": "bones",
+    "files": [
+      "FJ3156"
+    ]
+  },
+  {
+    "id": "FMA13072",
+    "name": "first lumbar vertebra",
+    "label": "Vertèbre L1",
+    "layer": "bones",
+    "files": [
+      "FJ3157"
+    ]
+  },
+  {
+    "id": "FMA13073",
+    "name": "second lumbar vertebra",
+    "label": "Vertèbre L2",
+    "layer": "bones",
+    "files": [
+      "FJ3159"
+    ]
+  },
+  {
+    "id": "FMA13074",
+    "name": "third lumbar vertebra",
+    "label": "Vertèbre L3",
+    "layer": "bones",
+    "files": [
+      "FJ3162"
+    ]
+  },
+  {
+    "id": "FMA13075",
+    "name": "fourth lumbar vertebra",
+    "label": "Vertèbre L4",
+    "layer": "bones",
+    "files": [
+      "FJ3165"
+    ]
+  },
+  {
+    "id": "FMA13076",
+    "name": "fifth lumbar vertebra",
+    "label": "Vertèbre L5",
+    "layer": "bones",
+    "files": [
+      "FJ3168"
+    ]
+  },
+  {
+    "id": "FMA7875",
+    "name": "right first costal cartilage",
+    "label": "Cartilage costal 1 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3333"
+    ]
+  },
+  {
+    "id": "FMA8005",
+    "name": "left first costal cartilage",
+    "label": "Cartilage costal 1 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3239"
+    ]
+  },
+  {
+    "id": "FMA7886",
+    "name": "right second costal cartilage",
+    "label": "Cartilage costal 2 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3335"
+    ]
+  },
+  {
+    "id": "FMA8031",
+    "name": "left second costal cartilage",
+    "label": "Cartilage costal 2 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3242"
+    ]
+  },
+  {
+    "id": "FMA7913",
+    "name": "right third costal cartilage",
+    "label": "Cartilage costal 3 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3337"
+    ]
+  },
+  {
+    "id": "FMA8058",
+    "name": "left third costal cartilage",
+    "label": "Cartilage costal 3 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3245"
+    ]
+  },
+  {
+    "id": "FMA7976",
+    "name": "right fourth costal cartilage",
+    "label": "Cartilage costal 4 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3339"
+    ]
+  },
+  {
+    "id": "FMA8167",
+    "name": "left fourth costal cartilage",
+    "label": "Cartilage costal 4 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3248"
+    ]
+  },
+  {
+    "id": "FMA8070",
+    "name": "right fifth costal cartilage",
+    "label": "Cartilage costal 5 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3341"
+    ]
+  },
+  {
+    "id": "FMA8112",
+    "name": "left fifth costal cartilage",
+    "label": "Cartilage costal 5 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3251"
+    ]
+  },
+  {
+    "id": "FMA8194",
+    "name": "right sixth costal cartilage",
+    "label": "Cartilage costal 6 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3343"
+    ]
+  },
+  {
+    "id": "FMA8221",
+    "name": "left sixth costal cartilage",
+    "label": "Cartilage costal 6 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3254"
+    ]
+  },
+  {
+    "id": "FMA8248",
+    "name": "right seventh costal cartilage",
+    "label": "Cartilage costal 7 · côté droit",
+    "layer": "bones",
+    "files": [
+      "FJ3345"
+    ]
+  },
+  {
+    "id": "FMA8275",
+    "name": "left seventh costal cartilage",
+    "label": "Cartilage costal 7 · côté gauche",
+    "layer": "bones",
+    "files": [
+      "FJ3255"
+    ]
+  },
+  {
+    "id": "FMA25058",
+    "name": "intervertebral disk of axis",
+    "label": "Disque intervertébral C2-C3",
+    "layer": "bones",
+    "files": [
+      "FJ3202"
+    ]
+  },
+  {
+    "id": "FMA13896",
+    "name": "intervertebral disk of third cervical vertebra",
+    "label": "Disque intervertébral C3-C4",
+    "layer": "bones",
+    "files": [
+      "FJ3213"
+    ]
+  },
+  {
+    "id": "FMA13897",
+    "name": "intervertebral disk of fourth cervical vertebra",
+    "label": "Disque intervertébral C4-C5",
+    "layer": "bones",
+    "files": [
+      "FJ3218"
+    ]
+  },
+  {
+    "id": "FMA13898",
+    "name": "intervertebral disk of fifth cervical vertebra",
+    "label": "Disque intervertébral C5-C6",
+    "layer": "bones",
+    "files": [
+      "FJ3219"
+    ]
+  },
+  {
+    "id": "FMA13899",
+    "name": "intervertebral disk of sixth cervical vertebra",
+    "label": "Disque intervertébral C6-C7",
+    "layer": "bones",
+    "files": [
+      "FJ3220"
+    ]
+  },
+  {
+    "id": "FMA13900",
+    "name": "intervertebral disk of seventh cervical vertebra",
+    "label": "Disque intervertébral C7-C8",
+    "layer": "bones",
+    "files": [
+      "FJ3221"
+    ]
+  },
+  {
+    "id": "FMA10458",
+    "name": "intervertebral disk of first thoracic vertebra",
+    "label": "Disque intervertébral T1-T2",
+    "layer": "bones",
+    "files": [
+      "FJ3222"
+    ]
+  },
+  {
+    "id": "FMA13495",
+    "name": "intervertebral disk of second thoracic vertebra",
+    "label": "Disque intervertébral T2-T3",
+    "layer": "bones",
+    "files": [
+      "FJ3223"
+    ]
+  },
+  {
+    "id": "FMA13500",
+    "name": "intervertebral disk of third thoracic vertebra",
+    "label": "Disque intervertébral T3-T4",
+    "layer": "bones",
+    "files": [
+      "FJ3224"
+    ]
+  },
+  {
+    "id": "FMA13501",
+    "name": "intervertebral disk of fourth thoracic vertebra",
+    "label": "Disque intervertébral T4-T5",
+    "layer": "bones",
+    "files": [
+      "FJ3203"
+    ]
+  },
+  {
+    "id": "FMA13502",
+    "name": "intervertebral disk of fifth thoracic vertebra",
+    "label": "Disque intervertébral T5-T6",
+    "layer": "bones",
+    "files": [
+      "FJ3204"
+    ]
+  },
+  {
+    "id": "FMA13503",
+    "name": "intervertebral disk of sixth thoracic vertebra",
+    "label": "Disque intervertébral T6-T7",
+    "layer": "bones",
+    "files": [
+      "FJ3205"
+    ]
+  },
+  {
+    "id": "FMA13504",
+    "name": "intervertebral disk of seventh thoracic vertebra",
+    "label": "Disque intervertébral T7-T8",
+    "layer": "bones",
+    "files": [
+      "FJ3206"
+    ]
+  },
+  {
+    "id": "FMA13505",
+    "name": "intervertebral disk of eighth thoracic vertebra",
+    "label": "Disque intervertébral T8-T9",
+    "layer": "bones",
+    "files": [
+      "FJ3207"
+    ]
+  },
+  {
+    "id": "FMA13506",
+    "name": "intervertebral disk of ninth thoracic vertebra",
+    "label": "Disque intervertébral T9-T10",
+    "layer": "bones",
+    "files": [
+      "FJ3208"
+    ]
+  },
+  {
+    "id": "FMA13507",
+    "name": "intervertebral disk of tenth thoracic vertebra",
+    "label": "Disque intervertébral T10-T11",
+    "layer": "bones",
+    "files": [
+      "FJ3209"
+    ]
+  },
+  {
+    "id": "FMA13508",
+    "name": "intervertebral disk of eleventh thoracic vertebra",
+    "label": "Disque intervertébral T11-T12",
+    "layer": "bones",
+    "files": [
+      "FJ3210"
+    ]
+  },
+  {
+    "id": "FMA16033",
+    "name": "intervertebral disk of first lumbar vertebra",
+    "label": "Disque intervertébral L1-L2",
+    "layer": "bones",
+    "files": [
+      "FJ3212"
+    ]
+  },
+  {
+    "id": "FMA16034",
+    "name": "intervertebral disk of second lumbar vertebra",
+    "label": "Disque intervertébral L2-L3",
+    "layer": "bones",
+    "files": [
+      "FJ3214"
+    ]
+  },
+  {
+    "id": "FMA16035",
+    "name": "intervertebral disk of third lumbar vertebra",
+    "label": "Disque intervertébral L3-L4",
+    "layer": "bones",
+    "files": [
+      "FJ3215"
+    ]
+  },
+  {
+    "id": "FMA16036",
+    "name": "intervertebral disk of fourth lumbar vertebra",
+    "label": "Disque intervertébral L4-L5",
+    "layer": "bones",
+    "files": [
+      "FJ3216"
+    ]
+  },
+  {
+    "id": "FMA16037",
+    "name": "intervertebral disk of fifth lumbar vertebra",
+    "label": "Disque intervertébral L5-S1",
+    "layer": "bones",
+    "files": [
+      "FJ3217"
+    ]
+  },
+  {
+    "id": "bp3d-hand-right",
+    "name": "selected bones of right hand",
+    "label": "Os de la main droite",
+    "layer": "bones",
+    "sourceConcepts": [
+      "FMA24460",
+      "FMA24463",
+      "FMA24461",
+      "FMA24462",
+      "FMA24459",
+      "FMA24455",
+      "FMA24458",
+      "FMA24456",
+      "FMA24457",
+      "FMA24451",
+      "FMA24454",
+      "FMA24452",
+      "FMA24453",
+      "FMA24450",
+      "FMA24446",
+      "FMA24472",
+      "FMA24464",
+      "FMA24470",
+      "FMA24448",
+      "FMA24437",
+      "FMA24441",
+      "FMA24435",
+      "FMA24466",
+      "FMA24468",
+      "FMA24443",
+      "FMA23725",
+      "FMA24439"
+    ],
+    "files": [
+      "FJ3193",
+      "FJ3194",
+      "FJ3196",
+      "FJ3197",
+      "FJ3198",
+      "FJ3292",
+      "FJ3303",
+      "FJ3304",
+      "FJ3306",
+      "FJ3322",
+      "FJ3323",
+      "FJ3325",
+      "FJ3326",
+      "FJ3327",
+      "FJ3350",
+      "FJ3352",
+      "FJ3354",
+      "FJ3356",
+      "FJ3358",
+      "FJ3361",
+      "FJ3367",
+      "FJ3374",
+      "FJ3382",
+      "FJ3383",
+      "FJ3388",
+      "FJ3389",
+      "FJ3390"
+    ]
+  },
+  {
+    "id": "bp3d-hand-left",
+    "name": "selected bones of left hand",
+    "label": "Os de la main gauche",
+    "layer": "bones",
+    "sourceConcepts": [
+      "FMA23953",
+      "FMA23959",
+      "FMA23955",
+      "FMA23957",
+      "FMA23951",
+      "FMA24447",
+      "FMA24473",
+      "FMA24465",
+      "FMA24471",
+      "FMA24449",
+      "FMA24438",
+      "FMA24442",
+      "FMA24436",
+      "FMA24467",
+      "FMA24469",
+      "FMA24444",
+      "FMA24445",
+      "FMA24440",
+      "FMA23938",
+      "FMA23944",
+      "FMA23940",
+      "FMA23942",
+      "FMA71915",
+      "FMA66791",
+      "FMA71908",
+      "FMA71916",
+      "FMA65470"
+    ],
+    "files": [
+      "FJ3183",
+      "FJ3184",
+      "FJ3186",
+      "FJ3187",
+      "FJ3188",
+      "FJ3240",
+      "FJ3243",
+      "FJ3246",
+      "FJ3249",
+      "FJ3252",
+      "FJ3257",
+      "FJ3261",
+      "FJ3268",
+      "FJ3276",
+      "FJ3278",
+      "FJ3283",
+      "FJ3284",
+      "FJ3285",
+      "FJ3291",
+      "FJ3296",
+      "FJ3297",
+      "FJ3299",
+      "FJ3313",
+      "FJ3314",
+      "FJ3316",
+      "FJ3317",
+      "FJ3318"
+    ]
+  },
+  {
+    "id": "bp3d-foot-right",
+    "name": "selected bones of right foot",
+    "label": "Os du pied droit",
+    "layer": "bones",
+    "sourceConcepts": [
+      "FMA32650",
+      "FMA32656",
+      "FMA32658",
+      "FMA32652",
+      "FMA32654",
+      "FMA32646",
+      "FMA230986",
+      "FMA32642",
+      "FMA32644",
+      "FMA24500",
+      "FMA43253",
+      "FMA32638",
+      "FMA32640",
+      "FMA32634",
+      "FMA32636",
+      "FMA24497",
+      "FMA24528",
+      "FMA24515",
+      "FMA24507",
+      "FMA24513",
+      "FMA24523",
+      "FMA24525",
+      "FMA24521",
+      "FMA24509",
+      "FMA24482",
+      "FMA24511",
+      "FMA45097"
+    ],
+    "files": [
+      "FJ3189",
+      "FJ3190",
+      "FJ3191",
+      "FJ3192",
+      "FJ3195",
+      "FJ3300",
+      "FJ3301",
+      "FJ3302",
+      "FJ3305",
+      "FJ3308",
+      "FJ3310",
+      "FJ3319",
+      "FJ3320",
+      "FJ3321",
+      "FJ3324",
+      "FJ3351",
+      "FJ3353",
+      "FJ3355",
+      "FJ3357",
+      "FJ3359",
+      "FJ3360",
+      "FJ3364",
+      "FJ3370",
+      "FJ3372",
+      "FJ3373",
+      "FJ3376",
+      "FJ3377",
+      "FJ3385"
+    ]
+  },
+  {
+    "id": "bp3d-foot-left",
+    "name": "selected bones of left foot",
+    "label": "Os du pied gauche",
+    "layer": "bones",
+    "sourceConcepts": [
+      "FMA32651",
+      "FMA32657",
+      "FMA32659",
+      "FMA32653",
+      "FMA32655",
+      "FMA24498",
+      "FMA24529",
+      "FMA24516",
+      "FMA24508",
+      "FMA24514",
+      "FMA24524",
+      "FMA24526",
+      "FMA24522",
+      "FMA24510",
+      "FMA24483",
+      "FMA24512",
+      "FMA32647",
+      "FMA230988",
+      "FMA32643",
+      "FMA32645",
+      "FMA24501",
+      "FMA43254",
+      "FMA32639",
+      "FMA32641",
+      "FMA32635",
+      "FMA32637",
+      "FMA45098"
+    ],
+    "files": [
+      "FJ3179",
+      "FJ3180",
+      "FJ3181",
+      "FJ3182",
+      "FJ3185",
+      "FJ3241",
+      "FJ3244",
+      "FJ3247",
+      "FJ3250",
+      "FJ3253",
+      "FJ3256",
+      "FJ3258",
+      "FJ3264",
+      "FJ3266",
+      "FJ3267",
+      "FJ3270",
+      "FJ3271",
+      "FJ3280",
+      "FJ3293",
+      "FJ3294",
+      "FJ3295",
+      "FJ3298",
+      "FJ3307",
+      "FJ3311",
+      "FJ3312",
+      "FJ3315",
+      "FJ3328",
+      "FJ3329"
+    ]
+  },
+  {
+    "id": "FMA22328",
+    "name": "right gluteus maximus",
+    "label": "Grand fessier · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1418"
+    ]
+  },
+  {
+    "id": "FMA22329",
+    "name": "left gluteus maximus",
+    "label": "Grand fessier · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1418M"
+    ]
+  },
+  {
+    "id": "FMA22330",
+    "name": "right gluteus medius",
+    "label": "Moyen fessier · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1419"
+    ]
+  },
+  {
+    "id": "FMA22331",
+    "name": "left gluteus medius",
+    "label": "Moyen fessier · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1419M"
+    ]
+  },
+  {
+    "id": "FMA22354",
+    "name": "right sartorius",
+    "label": "Sartorius · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1434"
+    ]
+  },
+  {
+    "id": "FMA22355",
+    "name": "left sartorius",
+    "label": "Sartorius · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1434M"
+    ]
+  },
+  {
+    "id": "FMA38928",
+    "name": "right rectus femoris",
+    "label": "Droit fémoral · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1433"
+    ]
+  },
+  {
+    "id": "FMA38929",
+    "name": "left rectus femoris",
+    "label": "Droit fémoral · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1433M"
+    ]
+  },
+  {
+    "id": "FMA22544",
+    "name": "right tibialis anterior",
+    "label": "Tibial antérieur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1439"
+    ]
+  },
+  {
+    "id": "FMA22545",
+    "name": "left tibialis anterior",
+    "label": "Tibial antérieur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1439M"
+    ]
+  },
+  {
+    "id": "FMA22558",
+    "name": "right soleus",
+    "label": "Soléaire · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1437"
+    ]
+  },
+  {
+    "id": "FMA22559",
+    "name": "left soleus",
+    "label": "Soléaire · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1437M"
+    ]
+  },
+  {
+    "id": "FMA13336",
+    "name": "right external oblique",
+    "label": "Oblique externe · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1452"
+    ]
+  },
+  {
+    "id": "FMA13337",
+    "name": "left external oblique",
+    "label": "Oblique externe · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1452M"
+    ]
+  },
+  {
+    "id": "FMA13373",
+    "name": "right pectoralis major",
+    "label": "Grand pectoral · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1446",
+      "FJ1464"
+    ]
+  },
+  {
+    "id": "FMA13374",
+    "name": "left pectoralis major",
+    "label": "Grand pectoral · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1446M",
+      "FJ1464M"
+    ]
+  },
+  {
+    "id": "FMA13375",
+    "name": "right pectoralis minor",
+    "label": "Petit pectoral · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1456"
+    ]
+  },
+  {
+    "id": "FMA13376",
+    "name": "left pectoralis minor",
+    "label": "Petit pectoral · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1456M"
+    ]
+  },
+  {
+    "id": "FMA34680",
+    "name": "clavicular part of right deltoid",
+    "label": "Deltoïde, portion claviculaire · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1468"
+    ]
+  },
+  {
+    "id": "FMA34681",
+    "name": "clavicular part of left deltoid",
+    "label": "Deltoïde, portion claviculaire · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1468M"
+    ]
+  },
+  {
+    "id": "FMA34682",
+    "name": "acromial part of right deltoid",
+    "label": "Deltoïde, portion acromiale · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1467"
+    ]
+  },
+  {
+    "id": "FMA34683",
+    "name": "acromial part of left deltoid",
+    "label": "Deltoïde, portion acromiale · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1467M"
+    ]
+  },
+  {
+    "id": "FMA34684",
+    "name": "spinal part of right deltoid",
+    "label": "Deltoïde, portion spinale · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1513"
+    ]
+  },
+  {
+    "id": "FMA34685",
+    "name": "spinal part of left deltoid",
+    "label": "Deltoïde, portion spinale · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1513M"
+    ]
+  },
+  {
+    "id": "FMA33581",
+    "name": "ascending part of right trapezius",
+    "label": "Trapèze, portion ascendante · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1520"
+    ]
+  },
+  {
+    "id": "FMA33583",
+    "name": "ascending part of left trapezius",
+    "label": "Trapèze, portion ascendante · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1520M"
+    ]
+  },
+  {
+    "id": "FMA33584",
+    "name": "transverse part of right trapezius",
+    "label": "Trapèze, portion transverse · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1554"
+    ]
+  },
+  {
+    "id": "FMA33585",
+    "name": "transverse part of left trapezius",
+    "label": "Trapèze, portion transverse · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1554M"
+    ]
+  },
+  {
+    "id": "FMA33586",
+    "name": "descending part of right trapezius",
+    "label": "Trapèze, portion descendante · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1521"
+    ]
+  },
+  {
+    "id": "FMA33587",
+    "name": "descending part of left trapezius",
+    "label": "Trapèze, portion descendante · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1521M"
+    ]
+  },
+  {
+    "id": "FMA37684",
+    "name": "short head of right biceps brachii",
+    "label": "Biceps brachial, chef court · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1512"
+    ]
+  },
+  {
+    "id": "FMA37685",
+    "name": "short head of left biceps brachii",
+    "label": "Biceps brachial, chef court · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1512M"
+    ]
+  },
+  {
+    "id": "FMA37686",
+    "name": "long head of right biceps brachii",
+    "label": "Biceps brachial, chef long · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1478"
+    ]
+  },
+  {
+    "id": "FMA37687",
+    "name": "long head of left biceps brachii",
+    "label": "Biceps brachial, chef long · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1478M"
+    ]
+  },
+  {
+    "id": "FMA37699",
+    "name": "long head of right triceps brachii",
+    "label": "Triceps brachial, chef long · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1479"
+    ]
+  },
+  {
+    "id": "FMA37700",
+    "name": "long head of left triceps brachii",
+    "label": "Triceps brachial, chef long · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1479M"
+    ]
+  },
+  {
+    "id": "FMA37695",
+    "name": "medial head of right triceps brachii",
+    "label": "Triceps brachial, chef médial · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1480"
+    ]
+  },
+  {
+    "id": "FMA37696",
+    "name": "medial head of left triceps brachii",
+    "label": "Triceps brachial, chef médial · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1480M"
+    ]
+  },
+  {
+    "id": "FMA37697",
+    "name": "lateral head of right triceps brachii",
+    "label": "Triceps brachial, chef latéral · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1477"
+    ]
+  },
+  {
+    "id": "FMA37698",
+    "name": "lateral head of left triceps brachii",
+    "label": "Triceps brachial, chef latéral · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1477M"
+    ]
+  },
+  {
+    "id": "FMA45957",
+    "name": "medial head of right gastrocnemius",
+    "label": "Gastrocnémien, chef médial · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1397"
+    ]
+  },
+  {
+    "id": "FMA45958",
+    "name": "medial head of left gastrocnemius",
+    "label": "Gastrocnémien, chef médial · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1397M"
+    ]
+  },
+  {
+    "id": "FMA45960",
+    "name": "lateral head of right gastrocnemius",
+    "label": "Gastrocnémien, chef latéral · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1394"
+    ]
+  },
+  {
+    "id": "FMA45961",
+    "name": "lateral head of left gastrocnemius",
+    "label": "Gastrocnémien, chef latéral · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1394M"
+    ]
+  },
+  {
+    "id": "FMA7088",
+    "name": "heart",
+    "label": "Cœur",
+    "layer": "organs",
+    "files": [
+      "FJ2417",
+      "FJ2418",
+      "FJ2419",
+      "FJ2420",
+      "FJ2421",
+      "FJ2422",
+      "FJ2423",
+      "FJ2424",
+      "FJ2425",
+      "FJ2426",
+      "FJ2427",
+      "FJ2429",
+      "FJ2430",
+      "FJ2431",
+      "FJ2432",
+      "FJ2433",
+      "FJ2434",
+      "FJ2435",
+      "FJ2436",
+      "FJ2437",
+      "FJ2438",
+      "FJ2439",
+      "FJ2631",
+      "FJ2632",
+      "FJ2633",
+      "FJ2634",
+      "FJ2635",
+      "FJ2636",
+      "FJ2637",
+      "FJ2638",
+      "FJ2639",
+      "FJ2640",
+      "FJ2641",
+      "FJ2642",
+      "FJ2643",
+      "FJ2644",
+      "FJ2645",
+      "FJ2646",
+      "FJ2647",
+      "FJ2648",
+      "FJ2649",
+      "FJ2650",
+      "FJ2651",
+      "FJ2652",
+      "FJ2653",
+      "FJ2654",
+      "FJ2655",
+      "FJ2656",
+      "FJ2667",
+      "FJ2668",
+      "FJ2670",
+      "FJ2671",
+      "FJ2672",
+      "FJ2673",
+      "FJ2674",
+      "FJ2675",
+      "FJ2676",
+      "FJ2677",
+      "FJ2692",
+      "FJ2693",
+      "FJ2694",
+      "FJ2695",
+      "FJ2696",
+      "FJ2697",
+      "FJ2698",
+      "FJ2699",
+      "FJ2700",
+      "FJ2714",
+      "FJ2715",
+      "FJ2716",
+      "FJ2717",
+      "FJ2718",
+      "FJ2719",
+      "FJ2720",
+      "FJ2721",
+      "FJ2722",
+      "FJ2723",
+      "FJ2724",
+      "FJ2727",
+      "FJ2728",
+      "FJ2729",
+      "FJ2731",
+      "FJ2737"
+    ]
+  },
+  {
+    "id": "FMA7309",
+    "name": "right lung",
+    "label": "Poumon droit",
+    "layer": "organs",
+    "files": [
+      "FJ2041",
+      "FJ2044",
+      "FJ2449",
+      "FJ2451",
+      "FJ2452",
+      "FJ2453",
+      "FJ2454",
+      "FJ2455",
+      "FJ2456",
+      "FJ2457",
+      "FJ2458",
+      "FJ2459",
+      "FJ2470",
+      "FJ2481",
+      "FJ2486",
+      "FJ2487",
+      "FJ2488",
+      "FJ2489",
+      "FJ2490",
+      "FJ2491",
+      "FJ2492",
+      "FJ2493",
+      "FJ2494",
+      "FJ2495",
+      "FJ2496",
+      "FJ2497",
+      "FJ2498",
+      "FJ2499",
+      "FJ2500",
+      "FJ2501",
+      "FJ2502",
+      "FJ2503",
+      "FJ2504",
+      "FJ2505",
+      "FJ2506",
+      "FJ2507",
+      "FJ2508",
+      "FJ2509",
+      "FJ2510",
+      "FJ2511",
+      "FJ2512",
+      "FJ2513",
+      "FJ2514",
+      "FJ2515",
+      "FJ2516",
+      "FJ2517",
+      "FJ2518",
+      "FJ2519",
+      "FJ2520",
+      "FJ2521",
+      "FJ2522",
+      "FJ2523",
+      "FJ2524",
+      "FJ2525",
+      "FJ2526",
+      "FJ2967",
+      "FJ2968",
+      "FJ2969",
+      "FJ2970",
+      "FJ2971",
+      "FJ2972",
+      "FJ2973",
+      "FJ2974",
+      "FJ2975",
+      "FJ2976",
+      "FJ2977",
+      "FJ2978",
+      "FJ2979",
+      "FJ2980",
+      "FJ2981",
+      "FJ2982",
+      "FJ2983",
+      "FJ2984",
+      "FJ2985",
+      "FJ2986",
+      "FJ2987",
+      "FJ2988",
+      "FJ2989",
+      "FJ2990",
+      "FJ2991",
+      "FJ2992",
+      "FJ2993",
+      "FJ2994",
+      "FJ2995",
+      "FJ2996",
+      "FJ2997",
+      "FJ2998",
+      "FJ2999",
+      "FJ3000",
+      "FJ3001",
+      "FJ3002",
+      "FJ3003",
+      "FJ3004",
+      "FJ3005",
+      "FJ3006",
+      "FJ3007",
+      "FJ3008",
+      "FJ3009",
+      "FJ3010",
+      "FJ3011",
+      "FJ3012",
+      "FJ3013",
+      "FJ3014",
+      "FJ3015",
+      "FJ3016",
+      "FJ3017",
+      "FJ3018",
+      "FJ3021",
+      "FJ3022",
+      "FJ3023",
+      "FJ3024",
+      "FJ3025",
+      "FJ3026",
+      "FJ3027",
+      "FJ3028",
+      "FJ3029",
+      "FJ3030",
+      "FJ3031",
+      "FJ3032",
+      "FJ3033",
+      "FJ3034",
+      "FJ3035",
+      "FJ3036",
+      "FJ3037",
+      "FJ3038",
+      "FJ3039",
+      "FJ3041",
+      "FJ3042",
+      "FJ3043",
+      "FJ3044",
+      "FJ3045",
+      "FJ3046",
+      "FJ3047",
+      "FJ3048",
+      "FJ3049",
+      "FJ3050",
+      "FJ3051",
+      "FJ3052",
+      "FJ3053",
+      "FJ3054",
+      "FJ3055",
+      "FJ3056",
+      "FJ3057",
+      "FJ3058",
+      "FJ3059",
+      "FJ3060",
+      "FJ3061",
+      "FJ3062",
+      "FJ3063",
+      "FJ3064",
+      "FJ3065",
+      "FJ3066",
+      "FJ3067",
+      "FJ3068",
+      "FJ3069",
+      "FJ3070"
+    ]
+  },
+  {
+    "id": "FMA7310",
+    "name": "left lung",
+    "label": "Poumon gauche",
+    "layer": "organs",
+    "files": [
+      "FJ2441",
+      "FJ2442",
+      "FJ2443",
+      "FJ2444",
+      "FJ2445",
+      "FJ2446",
+      "FJ2447",
+      "FJ2448",
+      "FJ2460",
+      "FJ2461",
+      "FJ2462",
+      "FJ2463",
+      "FJ2464",
+      "FJ2465",
+      "FJ2466",
+      "FJ2467",
+      "FJ2468",
+      "FJ2469",
+      "FJ2471",
+      "FJ2472",
+      "FJ2473",
+      "FJ2474",
+      "FJ2475",
+      "FJ2476",
+      "FJ2477",
+      "FJ2478",
+      "FJ2479",
+      "FJ2480",
+      "FJ2482",
+      "FJ2483",
+      "FJ2484",
+      "FJ2485",
+      "FJ2527",
+      "FJ2528",
+      "FJ2529",
+      "FJ2530",
+      "FJ2531",
+      "FJ2532",
+      "FJ2533",
+      "FJ2534",
+      "FJ2535",
+      "FJ2536",
+      "FJ2537",
+      "FJ2538",
+      "FJ2540",
+      "FJ2881",
+      "FJ2882",
+      "FJ2883",
+      "FJ2884",
+      "FJ2885",
+      "FJ2886",
+      "FJ2887",
+      "FJ2888",
+      "FJ2889",
+      "FJ2890",
+      "FJ2891",
+      "FJ2892",
+      "FJ2893",
+      "FJ2894",
+      "FJ2895",
+      "FJ2896",
+      "FJ2897",
+      "FJ2898",
+      "FJ2899",
+      "FJ2900",
+      "FJ2901",
+      "FJ2902",
+      "FJ2903",
+      "FJ2904",
+      "FJ2905",
+      "FJ2906",
+      "FJ2907",
+      "FJ2908",
+      "FJ2909",
+      "FJ2910",
+      "FJ2911",
+      "FJ2912",
+      "FJ2913",
+      "FJ2914",
+      "FJ2915",
+      "FJ2916",
+      "FJ2917",
+      "FJ2918",
+      "FJ2919",
+      "FJ2920",
+      "FJ2921",
+      "FJ2922",
+      "FJ2923",
+      "FJ2926",
+      "FJ2927",
+      "FJ2928",
+      "FJ2929",
+      "FJ2930",
+      "FJ2931",
+      "FJ2932",
+      "FJ2934",
+      "FJ2935",
+      "FJ2936",
+      "FJ2937",
+      "FJ2938",
+      "FJ2939",
+      "FJ2940",
+      "FJ2941",
+      "FJ2942",
+      "FJ2943",
+      "FJ2945",
+      "FJ2946",
+      "FJ2947",
+      "FJ2948",
+      "FJ2949",
+      "FJ2951",
+      "FJ2952",
+      "FJ2953",
+      "FJ2954",
+      "FJ2956",
+      "FJ2957",
+      "FJ2958",
+      "FJ2959",
+      "FJ2960",
+      "FJ2961",
+      "FJ2962",
+      "FJ2963",
+      "FJ2964",
+      "FJ2965"
+    ]
+  },
+  {
+    "id": "FMA50801",
+    "name": "brain",
+    "label": "Encéphale",
+    "layer": "organs",
+    "files": [
+      "FJ1730",
+      "FJ1731",
+      "FJ1732",
+      "FJ1733",
+      "FJ1738",
+      "FJ1739",
+      "FJ1740",
+      "FJ1743",
+      "FJ1744",
+      "FJ1745",
+      "FJ1746",
+      "FJ1747",
+      "FJ1748",
+      "FJ1749",
+      "FJ1750",
+      "FJ1751",
+      "FJ1758",
+      "FJ1759",
+      "FJ1760",
+      "FJ1762",
+      "FJ1767",
+      "FJ1769",
+      "FJ1770",
+      "FJ1775",
+      "FJ1779",
+      "FJ1780",
+      "FJ1781",
+      "FJ1783",
+      "FJ1784",
+      "FJ1785",
+      "FJ1786",
+      "FJ1787",
+      "FJ1788",
+      "FJ1789",
+      "FJ1790",
+      "FJ1791",
+      "FJ1792",
+      "FJ1795",
+      "FJ1797",
+      "FJ1798",
+      "FJ1800",
+      "FJ1801",
+      "FJ1806",
+      "FJ1807",
+      "FJ1808",
+      "FJ1810",
+      "FJ1814",
+      "FJ1817",
+      "FJ1822",
+      "FJ1826",
+      "FJ1828",
+      "FJ1830",
+      "FJ1831",
+      "FJ1833",
+      "FJ1834",
+      "FJ1835",
+      "FJ1836",
+      "FJ1841",
+      "FJ1842"
+    ]
+  },
+  {
+    "id": "FMA7197",
+    "name": "liver",
+    "label": "Foie",
+    "layer": "organs",
+    "files": [
+      "FJ1883",
+      "FJ1893",
+      "FJ1913",
+      "FJ1914",
+      "FJ1916",
+      "FJ2386",
+      "FJ2404",
+      "FJ2405",
+      "FJ2409",
+      "FJ2415",
+      "FJ2416",
+      "FJ2816",
+      "FJ2818",
+      "FJ2819",
+      "FJ2820",
+      "FJ2821",
+      "FJ2822",
+      "FJ2823",
+      "FJ2824",
+      "FJ3071",
+      "FJ3072",
+      "FJ3073",
+      "FJ3074",
+      "FJ3075",
+      "FJ3076",
+      "FJ3077",
+      "FJ3081",
+      "FJ3083",
+      "FJ3086",
+      "FJ3088",
+      "FJ3089",
+      "FJ3090",
+      "FJ3091",
+      "FJ3092",
+      "FJ3093",
+      "FJ3095",
+      "FJ3096",
+      "FJ3102",
+      "FJ3103",
+      "FJ3104",
+      "FJ3105",
+      "FJ3106",
+      "FJ3107",
+      "FJ3108",
+      "FJ3109",
+      "FJ3110",
+      "FJ3111",
+      "FJ3112",
+      "FJ3113",
+      "FJ3114",
+      "FJ3115",
+      "FJ3116",
+      "FJ3117",
+      "FJ3122",
+      "FJ3123",
+      "FJ3124",
+      "FJ3125",
+      "FJ3126",
+      "FJ3127",
+      "FJ3128"
+    ]
+  },
+  {
+    "id": "FMA7148",
+    "name": "stomach",
+    "label": "Estomac",
+    "layer": "organs",
+    "files": [
+      "FJ2564"
+    ]
+  },
+  {
+    "id": "FMA7204",
+    "name": "right kidney",
+    "label": "Rein droit",
+    "layer": "organs",
+    "files": [
+      "FJ3147"
+    ]
+  },
+  {
+    "id": "FMA7205",
+    "name": "left kidney",
+    "label": "Rein gauche",
+    "layer": "organs",
+    "files": [
+      "FJ3145"
+    ]
+  },
+  {
+    "id": "FMA7201",
+    "name": "large intestine",
+    "label": "Gros intestin",
+    "layer": "organs",
+    "files": [
+      "FJ2566",
+      "FJ2567",
+      "FJ2568",
+      "FJ2569",
+      "FJ2570",
+      "FJ2571",
+      "FJ2572",
+      "FJ2599"
+    ]
+  },
+  {
+    "id": "FMA7198",
+    "name": "pancreas",
+    "label": "Pancréas",
+    "layer": "organs",
+    "files": [
+      "FJ1895",
+      "FJ1896",
+      "FJ2629",
+      "FJ2630"
+    ]
+  },
+  {
+    "id": "FMA15900",
+    "name": "urinary bladder",
+    "label": "Vessie",
+    "layer": "organs",
+    "files": [
+      "FJ3149"
+    ]
+  },
+  {
+    "id": "FMA32544",
+    "name": "right supraspinatus",
+    "label": "Supra-épineux · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1506"
+    ]
+  },
+  {
+    "id": "FMA32545",
+    "name": "left supraspinatus",
+    "label": "Supra-épineux · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1506M"
+    ]
+  },
+  {
+    "id": "FMA32547",
+    "name": "right infraspinatus muscle",
+    "label": "Infra-épineux · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1500"
+    ]
+  },
+  {
+    "id": "FMA32548",
+    "name": "left infraspinatus muscle",
+    "label": "Infra-épineux · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1500M"
+    ]
+  },
+  {
+    "id": "FMA32553",
+    "name": "right teres minor",
+    "label": "Petit rond · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1508"
+    ]
+  },
+  {
+    "id": "FMA32554",
+    "name": "left teres minor",
+    "label": "Petit rond · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1508M"
+    ]
+  },
+  {
+    "id": "FMA32551",
+    "name": "right teres major",
+    "label": "Grand rond · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1507"
+    ]
+  },
+  {
+    "id": "FMA32552",
+    "name": "left teres major",
+    "label": "Grand rond · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1507M"
+    ]
+  },
+  {
+    "id": "FMA13414",
+    "name": "right subscapularis",
+    "label": "Subscapulaire · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1504"
+    ]
+  },
+  {
+    "id": "FMA13415",
+    "name": "left subscapularis",
+    "label": "Subscapulaire · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1504M"
+    ]
+  },
+  {
+    "id": "FMA37665",
+    "name": "right coracobrachialis",
+    "label": "Coracobrachial · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1488"
+    ]
+  },
+  {
+    "id": "FMA37666",
+    "name": "left coracobrachialis",
+    "label": "Coracobrachial · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1488M"
+    ]
+  },
+  {
+    "id": "FMA37668",
+    "name": "right brachialis",
+    "label": "Brachial · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1486"
+    ]
+  },
+  {
+    "id": "FMA37669",
+    "name": "left brachialis",
+    "label": "Brachial · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1486M"
+    ]
+  },
+  {
+    "id": "FMA37705",
+    "name": "right anconeus",
+    "label": "Anconé · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1485"
+    ]
+  },
+  {
+    "id": "FMA37706",
+    "name": "left anconeus",
+    "label": "Anconé · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1485M"
+    ]
+  },
+  {
+    "id": "FMA32540",
+    "name": "right levator scapulae",
+    "label": "Élévateur de la scapula · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1532"
+    ]
+  },
+  {
+    "id": "FMA32541",
+    "name": "left levator scapulae",
+    "label": "Élévateur de la scapula · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1532M"
+    ]
+  },
+  {
+    "id": "FMA13381",
+    "name": "right rhomboid major",
+    "label": "Grand rhomboïde · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1536"
+    ]
+  },
+  {
+    "id": "FMA13382",
+    "name": "left rhomboid major",
+    "label": "Grand rhomboïde · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1536M"
+    ]
+  },
+  {
+    "id": "FMA13383",
+    "name": "right rhomboid minor",
+    "label": "Petit rhomboïde · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1537"
+    ]
+  },
+  {
+    "id": "FMA13384",
+    "name": "left rhomboid minor",
+    "label": "Petit rhomboïde · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1537M"
+    ]
+  },
+  {
+    "id": "FMA13398",
+    "name": "right serratus anterior",
+    "label": "Dentelé antérieur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1459"
+    ]
+  },
+  {
+    "id": "FMA13399",
+    "name": "left serratus anterior",
+    "label": "Dentelé antérieur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1459M"
+    ]
+  },
+  {
+    "id": "FMA13412",
+    "name": "right subclavius",
+    "label": "Subclavier · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1460"
+    ]
+  },
+  {
+    "id": "FMA13411",
+    "name": "left subclavius",
+    "label": "Subclavier · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1460M"
+    ]
+  },
+  {
+    "id": "bp3d-rond-pronateur-right",
+    "name": "humeral head of right pronator teres + ulnar head of right pronator teres",
+    "label": "Rond pronateur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1474",
+      "FJ1516"
+    ],
+    "sourceConcepts": [
+      "FMA38560",
+      "FMA38562"
+    ]
+  },
+  {
+    "id": "bp3d-rond-pronateur-left",
+    "name": "humeral head of left pronator teres + ulnar head of left pronator teres",
+    "label": "Rond pronateur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1474M",
+      "FJ1516M"
+    ],
+    "sourceConcepts": [
+      "FMA38561",
+      "FMA38563"
+    ]
+  },
+  {
+    "id": "FMA38460",
+    "name": "right flexor carpi radialis",
+    "label": "Fléchisseur radial du carpe · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1496"
+    ]
+  },
+  {
+    "id": "FMA38461",
+    "name": "left flexor carpi radialis",
+    "label": "Fléchisseur radial du carpe · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1496M"
+    ]
+  },
+  {
+    "id": "FMA38463",
+    "name": "right palmaris longus",
+    "label": "Long palmaire · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1502"
+    ]
+  },
+  {
+    "id": "FMA38464",
+    "name": "left palmaris longus",
+    "label": "Long palmaire · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1502M"
+    ]
+  },
+  {
+    "id": "bp3d-fléchisseur-ulnaire-du-carpe-right",
+    "name": "humeral head of right flexor carpi ulnaris + ulnar head of right flexor carpi ulnaris",
+    "label": "Fléchisseur ulnaire du carpe · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1473",
+      "FJ1518"
+    ],
+    "sourceConcepts": [
+      "FMA38617",
+      "FMA38619"
+    ]
+  },
+  {
+    "id": "bp3d-fléchisseur-ulnaire-du-carpe-left",
+    "name": "humeral head of left flexor carpi ulnaris + ulnar head of left flexor carpi ulnaris",
+    "label": "Fléchisseur ulnaire du carpe · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1473M",
+      "FJ1518M"
+    ],
+    "sourceConcepts": [
+      "FMA38618",
+      "FMA38620"
+    ]
+  },
+  {
+    "id": "FMA38470",
+    "name": "right flexor digitorum superficialis",
+    "label": "Fléchisseur superficiel des doigts · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1475",
+      "FJ1499"
+    ]
+  },
+  {
+    "id": "FMA38471",
+    "name": "left flexor digitorum superficialis",
+    "label": "Fléchisseur superficiel des doigts · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1475M",
+      "FJ1499M"
+    ]
+  },
+  {
+    "id": "FMA38479",
+    "name": "right flexor digitorum profundus",
+    "label": "Fléchisseur profond des doigts · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1497"
+    ]
+  },
+  {
+    "id": "FMA38480",
+    "name": "left flexor digitorum profundus",
+    "label": "Fléchisseur profond des doigts · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1497M"
+    ]
+  },
+  {
+    "id": "FMA38482",
+    "name": "right flexor pollicis longus",
+    "label": "Long fléchisseur du pouce · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1498"
+    ]
+  },
+  {
+    "id": "FMA38484",
+    "name": "left flexor pollicis longus",
+    "label": "Long fléchisseur du pouce · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1498M"
+    ]
+  },
+  {
+    "id": "FMA38454",
+    "name": "right pronator quadratus",
+    "label": "Carré pronateur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1503"
+    ]
+  },
+  {
+    "id": "FMA38455",
+    "name": "left pronator quadratus",
+    "label": "Carré pronateur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1503M"
+    ]
+  },
+  {
+    "id": "FMA38486",
+    "name": "right brachioradialis",
+    "label": "Brachioradial · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1487"
+    ]
+  },
+  {
+    "id": "FMA38487",
+    "name": "left brachioradialis",
+    "label": "Brachioradial · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1487M"
+    ]
+  },
+  {
+    "id": "FMA38495",
+    "name": "right extensor carpi radialis longus",
+    "label": "Long extenseur radial du carpe · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1490"
+    ]
+  },
+  {
+    "id": "FMA38496",
+    "name": "left extensor carpi radialis longus",
+    "label": "Long extenseur radial du carpe · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1490M"
+    ]
+  },
+  {
+    "id": "FMA38498",
+    "name": "right extensor carpi radialis brevis",
+    "label": "Court extenseur radial du carpe · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1489"
+    ]
+  },
+  {
+    "id": "FMA38499",
+    "name": "left extensor carpi radialis brevis",
+    "label": "Court extenseur radial du carpe · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1489M"
+    ]
+  },
+  {
+    "id": "FMA38501",
+    "name": "right extensor digitorum",
+    "label": "Extenseur des doigts · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1492"
+    ]
+  },
+  {
+    "id": "FMA38502",
+    "name": "left extensor digitorum",
+    "label": "Extenseur des doigts · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1492M"
+    ]
+  },
+  {
+    "id": "FMA38504",
+    "name": "right extensor digiti minimi",
+    "label": "Extenseur du petit doigt · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1491"
+    ]
+  },
+  {
+    "id": "FMA38505",
+    "name": "left extensor digiti minimi",
+    "label": "Extenseur du petit doigt · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1491M"
+    ]
+  },
+  {
+    "id": "FMA38507",
+    "name": "right extensor carpi ulnaris",
+    "label": "Extenseur ulnaire du carpe · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1472",
+      "FJ1517"
+    ]
+  },
+  {
+    "id": "FMA38508",
+    "name": "left extensor carpi ulnaris",
+    "label": "Extenseur ulnaire du carpe · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1472M",
+      "FJ1517M"
+    ]
+  },
+  {
+    "id": "FMA38513",
+    "name": "right supinator",
+    "label": "Supinateur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1505"
+    ]
+  },
+  {
+    "id": "FMA38514",
+    "name": "left supinator",
+    "label": "Supinateur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1505M"
+    ]
+  },
+  {
+    "id": "FMA38516",
+    "name": "right abductor pollicis longus",
+    "label": "Long abducteur du pouce · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1484"
+    ]
+  },
+  {
+    "id": "FMA38517",
+    "name": "left abductor pollicis longus",
+    "label": "Long abducteur du pouce · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1484M"
+    ]
+  },
+  {
+    "id": "FMA38519",
+    "name": "right extensor pollicis brevis",
+    "label": "Court extenseur du pouce · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1494"
+    ]
+  },
+  {
+    "id": "FMA38520",
+    "name": "left extensor pollicis brevis",
+    "label": "Court extenseur du pouce · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1494M"
+    ]
+  },
+  {
+    "id": "FMA38522",
+    "name": "right extensor pollicis longus",
+    "label": "Long extenseur du pouce · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1495"
+    ]
+  },
+  {
+    "id": "FMA38523",
+    "name": "left extensor pollicis longus",
+    "label": "Long extenseur du pouce · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1495M"
+    ]
+  },
+  {
+    "id": "FMA38525",
+    "name": "right extensor indicis",
+    "label": "Extenseur de l'index · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1493"
+    ]
+  },
+  {
+    "id": "FMA38526",
+    "name": "left extensor indicis",
+    "label": "Extenseur de l'index · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1493M"
+    ]
+  },
+  {
+    "id": "FMA37386",
+    "name": "right abductor pollicis brevis",
+    "label": "Court abducteur du pouce · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1483"
+    ]
+  },
+  {
+    "id": "FMA37387",
+    "name": "left abductor pollicis brevis",
+    "label": "Court abducteur du pouce · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1483M"
+    ]
+  },
+  {
+    "id": "FMA37388",
+    "name": "right flexor pollicis brevis",
+    "label": "Court fléchisseur du pouce · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1469M"
+    ]
+  },
+  {
+    "id": "FMA37389",
+    "name": "left flexor pollicis brevis",
+    "label": "Court fléchisseur du pouce · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1469"
+    ]
+  },
+  {
+    "id": "FMA37390",
+    "name": "right opponens pollicis",
+    "label": "Opposant du pouce · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1501"
+    ]
+  },
+  {
+    "id": "FMA37391",
+    "name": "left opponens pollicis",
+    "label": "Opposant du pouce · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1501M"
+    ]
+  },
+  {
+    "id": "FMA37396",
+    "name": "abductor digiti minimi of right hand",
+    "label": "Abducteur du petit doigt · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1466"
+    ]
+  },
+  {
+    "id": "FMA37397",
+    "name": "abductor digiti minimi of left hand",
+    "label": "Abducteur du petit doigt · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1466M"
+    ]
+  },
+  {
+    "id": "FMA37398",
+    "name": "flexor digiti minimi brevis of right hand",
+    "label": "Court fléchisseur du petit doigt · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1470"
+    ]
+  },
+  {
+    "id": "FMA37399",
+    "name": "flexor digiti minimi brevis of left hand",
+    "label": "Court fléchisseur du petit doigt · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1470M"
+    ]
+  },
+  {
+    "id": "FMA37400",
+    "name": "opponens digiti minimi of right hand",
+    "label": "Opposant du petit doigt · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1482"
+    ]
+  },
+  {
+    "id": "FMA37401",
+    "name": "opponens digiti minimi of left hand",
+    "label": "Opposant du petit doigt · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1482M"
+    ]
+  },
+  {
+    "id": "FMA22342",
+    "name": "right psoas major",
+    "label": "Grand psoas · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1431"
+    ]
+  },
+  {
+    "id": "FMA22343",
+    "name": "left psoas major",
+    "label": "Grand psoas · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1431M"
+    ]
+  },
+  {
+    "id": "FMA22322",
+    "name": "right iliacus",
+    "label": "Iliaque · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1422"
+    ]
+  },
+  {
+    "id": "FMA22323",
+    "name": "left iliacus",
+    "label": "Iliaque · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1422M"
+    ]
+  },
+  {
+    "id": "FMA22332",
+    "name": "right gluteus minimus",
+    "label": "Petit fessier · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1420"
+    ]
+  },
+  {
+    "id": "FMA22333",
+    "name": "left gluteus minimus",
+    "label": "Petit fessier · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1420M"
+    ]
+  },
+  {
+    "id": "FMA22425",
+    "name": "right tensor fasciae latae",
+    "label": "Tenseur du fascia lata · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1438"
+    ]
+  },
+  {
+    "id": "FMA22426",
+    "name": "left tensor fasciae latae",
+    "label": "Tenseur du fascia lata · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1438M"
+    ]
+  },
+  {
+    "id": "FMA22340",
+    "name": "right piriformis",
+    "label": "Piriforme · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1428"
+    ]
+  },
+  {
+    "id": "FMA22341",
+    "name": "left piriformis",
+    "label": "Piriforme · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1428M"
+    ]
+  },
+  {
+    "id": "FMA22324",
+    "name": "right obturator internus",
+    "label": "Obturateur interne · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1426"
+    ]
+  },
+  {
+    "id": "FMA22325",
+    "name": "left obturator internus",
+    "label": "Obturateur interne · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1426M"
+    ]
+  },
+  {
+    "id": "FMA22326",
+    "name": "right obturator externus",
+    "label": "Obturateur externe · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1425"
+    ]
+  },
+  {
+    "id": "FMA22327",
+    "name": "left obturator externus",
+    "label": "Obturateur externe · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1425M"
+    ]
+  },
+  {
+    "id": "FMA22334",
+    "name": "right gemellus superior",
+    "label": "Jumeau supérieur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1417"
+    ]
+  },
+  {
+    "id": "FMA22335",
+    "name": "left gemellus superior",
+    "label": "Jumeau supérieur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1417M"
+    ]
+  },
+  {
+    "id": "FMA22336",
+    "name": "right gemellus inferior",
+    "label": "Jumeau inférieur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1416"
+    ]
+  },
+  {
+    "id": "FMA22337",
+    "name": "left gemellus inferior",
+    "label": "Jumeau inférieur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1416M"
+    ]
+  },
+  {
+    "id": "FMA22338",
+    "name": "right quadratus femoris",
+    "label": "Carré fémoral · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1432"
+    ]
+  },
+  {
+    "id": "FMA22339",
+    "name": "left quadratus femoris",
+    "label": "Carré fémoral · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1432M"
+    ]
+  },
+  {
+    "id": "FMA38930",
+    "name": "right vastus lateralis",
+    "label": "Vaste latéral · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1442"
+    ]
+  },
+  {
+    "id": "FMA38931",
+    "name": "left vastus lateralis",
+    "label": "Vaste latéral · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1442M"
+    ]
+  },
+  {
+    "id": "FMA38932",
+    "name": "right vastus medialis",
+    "label": "Vaste médial · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1443"
+    ]
+  },
+  {
+    "id": "FMA38933",
+    "name": "left vastus medialis",
+    "label": "Vaste médial · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1443M"
+    ]
+  },
+  {
+    "id": "FMA38934",
+    "name": "right vastus intermedius",
+    "label": "Vaste intermédiaire · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1441"
+    ]
+  },
+  {
+    "id": "FMA38935",
+    "name": "left vastus intermedius",
+    "label": "Vaste intermédiaire · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1441M"
+    ]
+  },
+  {
+    "id": "FMA22450",
+    "name": "right pectineus",
+    "label": "Pectiné · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1427"
+    ]
+  },
+  {
+    "id": "FMA22451",
+    "name": "left pectineus",
+    "label": "Pectiné · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1427M"
+    ]
+  },
+  {
+    "id": "FMA22456",
+    "name": "right adductor longus",
+    "label": "Long adducteur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1402"
+    ]
+  },
+  {
+    "id": "FMA22457",
+    "name": "left adductor longus",
+    "label": "Long adducteur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1402M"
+    ]
+  },
+  {
+    "id": "FMA22452",
+    "name": "right adductor brevis",
+    "label": "Court adducteur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1401"
+    ]
+  },
+  {
+    "id": "FMA22454",
+    "name": "left adductor brevis",
+    "label": "Court adducteur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1401M"
+    ]
+  },
+  {
+    "id": "FMA22459",
+    "name": "right adductor magnus",
+    "label": "Grand adducteur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1403"
+    ]
+  },
+  {
+    "id": "FMA22460",
+    "name": "left adductor magnus",
+    "label": "Grand adducteur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1403M"
+    ]
+  },
+  {
+    "id": "FMA43886",
+    "name": "right adductor minimus",
+    "label": "Petit adducteur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1404"
+    ]
+  },
+  {
+    "id": "FMA43887",
+    "name": "left adductor minimus",
+    "label": "Petit adducteur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1404M"
+    ]
+  },
+  {
+    "id": "FMA43883",
+    "name": "right gracilis",
+    "label": "Gracile · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1421"
+    ]
+  },
+  {
+    "id": "FMA43884",
+    "name": "left gracilis",
+    "label": "Gracile · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1421M"
+    ]
+  },
+  {
+    "id": "FMA22358",
+    "name": "right semitendinosus",
+    "label": "Semi-tendineux · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1436"
+    ]
+  },
+  {
+    "id": "FMA22359",
+    "name": "left semitendinosus",
+    "label": "Semi-tendineux · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1436M"
+    ]
+  },
+  {
+    "id": "FMA22448",
+    "name": "right semimembranosus",
+    "label": "Semi-membraneux · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1435"
+    ]
+  },
+  {
+    "id": "FMA22449",
+    "name": "left semimembranosus",
+    "label": "Semi-membraneux · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1435M"
+    ]
+  },
+  {
+    "id": "bp3d-biceps-fémoral-right",
+    "name": "long head of right biceps femoris + short head of right biceps femoris",
+    "label": "Biceps fémoral · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1395",
+      "FJ1444"
+    ],
+    "sourceConcepts": [
+      "FMA45888",
+      "FMA45891"
+    ]
+  },
+  {
+    "id": "bp3d-biceps-fémoral-left",
+    "name": "long head of left biceps femoris + short head of left biceps femoris",
+    "label": "Biceps fémoral · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1395M",
+      "FJ1444M"
+    ],
+    "sourceConcepts": [
+      "FMA45889",
+      "FMA45892"
+    ]
+  },
+  {
+    "id": "FMA22548",
+    "name": "right extensor digitorum longus",
+    "label": "Long extenseur des orteils · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1406"
+    ]
+  },
+  {
+    "id": "FMA22549",
+    "name": "left extensor digitorum longus",
+    "label": "Long extenseur des orteils · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1406M"
+    ]
+  },
+  {
+    "id": "FMA22546",
+    "name": "right extensor hallucis longus",
+    "label": "Long extenseur de l'hallux · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1408"
+    ]
+  },
+  {
+    "id": "FMA22547",
+    "name": "left extensor hallucis longus",
+    "label": "Long extenseur de l'hallux · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1408M"
+    ]
+  },
+  {
+    "id": "FMA22550",
+    "name": "right fibularis tertius",
+    "label": "Troisième fibulaire · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1411"
+    ]
+  },
+  {
+    "id": "FMA22551",
+    "name": "left fibularis tertius",
+    "label": "Troisième fibulaire · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1411M"
+    ]
+  },
+  {
+    "id": "FMA22552",
+    "name": "right fibularis longus",
+    "label": "Long fibulaire · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1410"
+    ]
+  },
+  {
+    "id": "FMA22553",
+    "name": "left fibularis longus",
+    "label": "Long fibulaire · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1410M"
+    ]
+  },
+  {
+    "id": "FMA22554",
+    "name": "right fibularis brevis",
+    "label": "Court fibulaire · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1409"
+    ]
+  },
+  {
+    "id": "FMA22555",
+    "name": "left fibularis brevis",
+    "label": "Court fibulaire · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1409M"
+    ]
+  },
+  {
+    "id": "FMA22560",
+    "name": "right plantaris",
+    "label": "Plantaire · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1429"
+    ]
+  },
+  {
+    "id": "FMA22561",
+    "name": "left plantaris",
+    "label": "Plantaire · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1429M"
+    ]
+  },
+  {
+    "id": "FMA22591",
+    "name": "right popliteus",
+    "label": "Poplité · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1430"
+    ]
+  },
+  {
+    "id": "FMA22592",
+    "name": "left popliteus",
+    "label": "Poplité · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1430M"
+    ]
+  },
+  {
+    "id": "FMA65016",
+    "name": "right flexor digitorum longus",
+    "label": "Long fléchisseur des orteils · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1414"
+    ]
+  },
+  {
+    "id": "FMA65017",
+    "name": "left flexor digitorum longus",
+    "label": "Long fléchisseur des orteils · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1414M"
+    ]
+  },
+  {
+    "id": "FMA65014",
+    "name": "right flexor hallucis longus",
+    "label": "Long fléchisseur de l'hallux · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1415"
+    ]
+  },
+  {
+    "id": "FMA65015",
+    "name": "left flexor hallucis longus",
+    "label": "Long fléchisseur de l'hallux · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1415M"
+    ]
+  },
+  {
+    "id": "FMA65018",
+    "name": "right tibialis posterior",
+    "label": "Tibial postérieur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1440"
+    ]
+  },
+  {
+    "id": "FMA65019",
+    "name": "left tibialis posterior",
+    "label": "Tibial postérieur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1440M"
+    ]
+  },
+  {
+    "id": "FMA51144",
+    "name": "right extensor hallucis brevis",
+    "label": "Court extenseur de l'hallux · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1407"
+    ]
+  },
+  {
+    "id": "FMA51145",
+    "name": "left extensor hallucis brevis",
+    "label": "Court extenseur de l'hallux · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1407M"
+    ]
+  },
+  {
+    "id": "FMA37459",
+    "name": "right abductor hallucis",
+    "label": "Abducteur de l'hallux · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1400"
+    ]
+  },
+  {
+    "id": "FMA37460",
+    "name": "left abductor hallucis",
+    "label": "Abducteur de l'hallux · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1400M"
+    ]
+  },
+  {
+    "id": "FMA37461",
+    "name": "right flexor digitorum brevis",
+    "label": "Court fléchisseur des orteils · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1413"
+    ]
+  },
+  {
+    "id": "FMA37462",
+    "name": "left flexor digitorum brevis",
+    "label": "Court fléchisseur des orteils · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1413M"
+    ]
+  },
+  {
+    "id": "FMA37465",
+    "name": "right flexor accessorius",
+    "label": "Carré plantaire · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1412"
+    ]
+  },
+  {
+    "id": "FMA37466",
+    "name": "left flexor accessorius",
+    "label": "Carré plantaire · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1412M"
+    ]
+  },
+  {
+    "id": "FMA37463",
+    "name": "abductor digiti minimi of right foot",
+    "label": "Abducteur du petit orteil · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1390"
+    ]
+  },
+  {
+    "id": "FMA37464",
+    "name": "abductor digiti minimi of left foot",
+    "label": "Abducteur du petit orteil · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1390M"
+    ]
+  },
+  {
+    "id": "FMA37471",
+    "name": "flexor digiti minimi brevis of right foot",
+    "label": "Court fléchisseur du petit orteil · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1391"
+    ]
+  },
+  {
+    "id": "FMA37472",
+    "name": "flexor digiti minimi brevis of left foot",
+    "label": "Court fléchisseur du petit orteil · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1391M"
+    ]
+  },
+  {
+    "id": "FMA86034",
+    "name": "opponens digiti minimi of right foot",
+    "label": "Opposant du petit orteil · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1399"
+    ]
+  },
+  {
+    "id": "FMA86035",
+    "name": "opponens digiti minimi of left foot",
+    "label": "Opposant du petit orteil · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1399M"
+    ]
+  },
+  {
+    "id": "bp3d-lombricaux-du-pied-right",
+    "name": "first lumbrical of right foot + second lumbrical of right foot + third lumbrical of right foot + fourth lumbrical of right foot",
+    "label": "Lombricaux du pied · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1383",
+      "FJ1385",
+      "FJ1387",
+      "FJ1389"
+    ],
+    "sourceConcepts": [
+      "FMA37717",
+      "FMA37719",
+      "FMA37485",
+      "FMA37483"
+    ]
+  },
+  {
+    "id": "bp3d-lombricaux-du-pied-left",
+    "name": "first lumbrical of left foot + second lumbrical of left foot + third lumbrical of left foot + fourth lumbrical of left foot",
+    "label": "Lombricaux du pied · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1383M",
+      "FJ1385M",
+      "FJ1387M",
+      "FJ1389M"
+    ],
+    "sourceConcepts": [
+      "FMA37718",
+      "FMA37720",
+      "FMA37486",
+      "FMA37484"
+    ]
+  },
+  {
+    "id": "bp3d-interosseux-plantaires-right",
+    "name": "first plantar interosseous of right foot + second plantar interosseous of right foot + third plantar interosseous of right foot",
+    "label": "Interosseux plantaires · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1384",
+      "FJ1386",
+      "FJ1388"
+    ],
+    "sourceConcepts": [
+      "FMA37745",
+      "FMA37743",
+      "FMA37741"
+    ]
+  },
+  {
+    "id": "bp3d-interosseux-plantaires-left",
+    "name": "first plantar interosseous of left foot + second plantar interosseous of left foot + third plantar interosseous of left foot",
+    "label": "Interosseux plantaires · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1384M",
+      "FJ1386M",
+      "FJ1388M"
+    ],
+    "sourceConcepts": [
+      "FMA37746",
+      "FMA37744",
+      "FMA37742"
+    ]
+  },
+  {
+    "id": "FMA45739",
+    "name": "right platysma",
+    "label": "Platysma · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1587"
+    ]
+  },
+  {
+    "id": "FMA45740",
+    "name": "left platysma",
+    "label": "Platysma · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1558"
+    ]
+  },
+  {
+    "id": "FMA13408",
+    "name": "right sternocleidomastoid",
+    "label": "Sterno-cléido-mastoïdien · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1595"
+    ]
+  },
+  {
+    "id": "FMA13409",
+    "name": "left sternocleidomastoid",
+    "label": "Sterno-cléido-mastoïdien · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1573"
+    ]
+  },
+  {
+    "id": "FMA13392",
+    "name": "right scalenus anterior",
+    "label": "Scalène antérieur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1592"
+    ]
+  },
+  {
+    "id": "FMA13393",
+    "name": "left scalenus anterior",
+    "label": "Scalène antérieur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1570"
+    ]
+  },
+  {
+    "id": "FMA13390",
+    "name": "right scalenus medius",
+    "label": "Scalène moyen · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1593"
+    ]
+  },
+  {
+    "id": "FMA13391",
+    "name": "left scalenus medius",
+    "label": "Scalène moyen · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1571"
+    ]
+  },
+  {
+    "id": "FMA13388",
+    "name": "right scalenus posterior",
+    "label": "Scalène postérieur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1594"
+    ]
+  },
+  {
+    "id": "FMA13389",
+    "name": "left scalenus posterior",
+    "label": "Scalène postérieur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1572"
+    ]
+  },
+  {
+    "id": "FMA46309",
+    "name": "right longus capitis",
+    "label": "Long de la tête · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1582"
+    ]
+  },
+  {
+    "id": "FMA46310",
+    "name": "left longus capitis",
+    "label": "Long de la tête · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1561"
+    ]
+  },
+  {
+    "id": "FMA46313",
+    "name": "right rectus capitis anterior",
+    "label": "Droit antérieur de la tête · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1588"
+    ]
+  },
+  {
+    "id": "FMA46314",
+    "name": "left rectus capitis anterior",
+    "label": "Droit antérieur de la tête · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1566"
+    ]
+  },
+  {
+    "id": "FMA46317",
+    "name": "right rectus capitis lateralis",
+    "label": "Droit latéral de la tête · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1591"
+    ]
+  },
+  {
+    "id": "FMA46318",
+    "name": "left rectus capitis lateralis",
+    "label": "Droit latéral de la tête · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1569"
+    ]
+  },
+  {
+    "id": "FMA46292",
+    "name": "right digastric",
+    "label": "Digastrique · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1556",
+      "FJ1579"
+    ]
+  },
+  {
+    "id": "FMA46293",
+    "name": "left digastric",
+    "label": "Digastrique · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1555",
+      "FJ1560",
+      "FJ1578"
+    ]
+  },
+  {
+    "id": "FMA45826",
+    "name": "right stylohyoid",
+    "label": "Stylo-hyoïdien · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1598"
+    ]
+  },
+  {
+    "id": "FMA45827",
+    "name": "left stylohyoid",
+    "label": "Stylo-hyoïdien · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1576"
+    ]
+  },
+  {
+    "id": "FMA46321",
+    "name": "right mylohyoid",
+    "label": "Mylo-hyoïdien · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1583"
+    ]
+  },
+  {
+    "id": "FMA46322",
+    "name": "left mylohyoid",
+    "label": "Mylo-hyoïdien · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1562"
+    ]
+  },
+  {
+    "id": "FMA46326",
+    "name": "right geniohyoid",
+    "label": "Génio-hyoïdien · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1580"
+    ]
+  },
+  {
+    "id": "FMA46327",
+    "name": "left geniohyoid",
+    "label": "Génio-hyoïdien · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1559"
+    ]
+  },
+  {
+    "id": "FMA13346",
+    "name": "right sternohyoid",
+    "label": "Sterno-hyoïdien · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1596"
+    ]
+  },
+  {
+    "id": "FMA13347",
+    "name": "left sternohyoid",
+    "label": "Sterno-hyoïdien · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1574"
+    ]
+  },
+  {
+    "id": "FMA13350",
+    "name": "right sternothyroid",
+    "label": "Sterno-thyroïdien · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1597"
+    ]
+  },
+  {
+    "id": "FMA13351",
+    "name": "left sternothyroid",
+    "label": "Sterno-thyroïdien · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1575"
+    ]
+  },
+  {
+    "id": "FMA13352",
+    "name": "right thyrohyoid",
+    "label": "Thyro-hyoïdien · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1599"
+    ]
+  },
+  {
+    "id": "FMA13353",
+    "name": "left thyrohyoid",
+    "label": "Thyro-hyoïdien · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1577"
+    ]
+  },
+  {
+    "id": "FMA13348",
+    "name": "right omohyoid",
+    "label": "Omo-hyoïdien · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1586"
+    ]
+  },
+  {
+    "id": "FMA13349",
+    "name": "left omohyoid",
+    "label": "Omo-hyoïdien · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1565"
+    ]
+  },
+  {
+    "id": "FMA22728",
+    "name": "right splenius capitis",
+    "label": "Splénius de la tête · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1545"
+    ]
+  },
+  {
+    "id": "FMA22729",
+    "name": "left splenius capitis",
+    "label": "Splénius de la tête · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1545M"
+    ]
+  },
+  {
+    "id": "FMA22726",
+    "name": "right splenius cervicis",
+    "label": "Splénius du cou · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1546"
+    ]
+  },
+  {
+    "id": "FMA22727",
+    "name": "left splenius cervicis",
+    "label": "Splénius du cou · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1546M"
+    ]
+  },
+  {
+    "id": "FMA13403",
+    "name": "right serratus posterior superior",
+    "label": "Dentelé postérieur supérieur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1542"
+    ]
+  },
+  {
+    "id": "FMA13404",
+    "name": "left serratus posterior superior",
+    "label": "Dentelé postérieur supérieur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1542M"
+    ]
+  },
+  {
+    "id": "FMA13405",
+    "name": "right serratus posterior inferior",
+    "label": "Dentelé postérieur inférieur · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1541"
+    ]
+  },
+  {
+    "id": "FMA13406",
+    "name": "left serratus posterior inferior",
+    "label": "Dentelé postérieur inférieur · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1541M"
+    ]
+  },
+  {
+    "id": "FMA22740",
+    "name": "right iliocostalis lumborum",
+    "label": "Ilio-costal des lombes · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1527"
+    ]
+  },
+  {
+    "id": "FMA22741",
+    "name": "left iliocostalis lumborum",
+    "label": "Ilio-costal des lombes · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1527M"
+    ]
+  },
+  {
+    "id": "FMA22742",
+    "name": "right iliocostalis thoracis",
+    "label": "Ilio-costal du thorax · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1528"
+    ]
+  },
+  {
+    "id": "FMA22743",
+    "name": "left iliocostalis thoracis",
+    "label": "Ilio-costal du thorax · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1528M"
+    ]
+  },
+  {
+    "id": "FMA22744",
+    "name": "right iliocostalis cervicis",
+    "label": "Ilio-costal du cou · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1526"
+    ]
+  },
+  {
+    "id": "FMA22745",
+    "name": "left iliocostalis cervicis",
+    "label": "Ilio-costal du cou · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1526M"
+    ]
+  },
+  {
+    "id": "FMA22751",
+    "name": "right longissimus thoracis",
+    "label": "Longissimus du thorax · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1535"
+    ]
+  },
+  {
+    "id": "FMA22753",
+    "name": "left longissimus thoracis",
+    "label": "Longissimus du thorax · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1535M"
+    ]
+  },
+  {
+    "id": "FMA22757",
+    "name": "right longissimus cervicis",
+    "label": "Longissimus du cou · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1534"
+    ]
+  },
+  {
+    "id": "FMA22758",
+    "name": "left longissimus cervicis",
+    "label": "Longissimus du cou · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1534M"
+    ]
+  },
+  {
+    "id": "FMA22754",
+    "name": "right longissimus capitis",
+    "label": "Longissimus de la tête · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1533"
+    ]
+  },
+  {
+    "id": "FMA22756",
+    "name": "left longissimus capitis",
+    "label": "Longissimus de la tête · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1533M"
+    ]
+  },
+  {
+    "id": "FMA22779",
+    "name": "right spinalis thoracis",
+    "label": "Épineux du thorax · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1544"
+    ]
+  },
+  {
+    "id": "FMA22780",
+    "name": "left spinalis thoracis",
+    "label": "Épineux du thorax · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1544M"
+    ]
+  },
+  {
+    "id": "FMA22872",
+    "name": "right semispinalis thoracis",
+    "label": "Semi-épineux du thorax · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1540"
+    ]
+  },
+  {
+    "id": "FMA22873",
+    "name": "left semispinalis thoracis",
+    "label": "Semi-épineux du thorax · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1540M"
+    ]
+  },
+  {
+    "id": "FMA22874",
+    "name": "right semispinalis cervicis",
+    "label": "Semi-épineux du cou · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1539"
+    ]
+  },
+  {
+    "id": "FMA22875",
+    "name": "left semispinalis cervicis",
+    "label": "Semi-épineux du cou · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1539M"
+    ]
+  },
+  {
+    "id": "FMA22876",
+    "name": "right semispinalis capitis",
+    "label": "Semi-épineux de la tête · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1538"
+    ]
+  },
+  {
+    "id": "FMA22877",
+    "name": "left semispinalis capitis",
+    "label": "Semi-épineux de la tête · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1538M"
+    ]
+  },
+  {
+    "id": "FMA32530",
+    "name": "right rectus capitis posterior major",
+    "label": "Grand droit postérieur de la tête · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1589"
+    ]
+  },
+  {
+    "id": "FMA32531",
+    "name": "left rectus capitis posterior major",
+    "label": "Grand droit postérieur de la tête · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1567"
+    ]
+  },
+  {
+    "id": "FMA32532",
+    "name": "right rectus capitis posterior minor",
+    "label": "Petit droit postérieur de la tête · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1590"
+    ]
+  },
+  {
+    "id": "FMA32533",
+    "name": "left rectus capitis posterior minor",
+    "label": "Petit droit postérieur de la tête · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1568"
+    ]
+  },
+  {
+    "id": "FMA32534",
+    "name": "right obliquus capitis superior",
+    "label": "Oblique supérieur de la tête · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1585"
+    ]
+  },
+  {
+    "id": "FMA32535",
+    "name": "left obliquus capitis superior",
+    "label": "Oblique supérieur de la tête · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1564"
+    ]
+  },
+  {
+    "id": "FMA32536",
+    "name": "right obliquus capitis inferior",
+    "label": "Oblique inférieur de la tête · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1584"
+    ]
+  },
+  {
+    "id": "FMA32537",
+    "name": "left obliquus capitis inferior",
+    "label": "Oblique inférieur de la tête · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1563"
+    ]
+  },
+  {
+    "id": "FMA13295",
+    "name": "diaphragm",
+    "label": "Diaphragme",
+    "layer": "muscles",
+    "files": [
+      "FJ3131"
+    ]
+  },
+  {
+    "id": "FMA9756",
+    "name": "external intercostal muscle",
+    "label": "Muscles intercostaux externes",
+    "layer": "muscles",
+    "files": [
+      "FJ1451",
+      "FJ1451M"
+    ]
+  },
+  {
+    "id": "FMA9757",
+    "name": "internal intercostal muscle",
+    "label": "Muscles intercostaux internes",
+    "layer": "muscles",
+    "files": [
+      "FJ1455",
+      "FJ1455M"
+    ]
+  },
+  {
+    "id": "FMA9758",
+    "name": "innermost intercostal muscle",
+    "label": "Muscles intercostaux intimes",
+    "layer": "muscles",
+    "files": [
+      "FJ1454",
+      "FJ1454M"
+    ]
+  },
+  {
+    "id": "FMA9761",
+    "name": "right transversus thoracis",
+    "label": "Transverse du thorax · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1461"
+    ]
+  },
+  {
+    "id": "FMA9762",
+    "name": "left transversus thoracis",
+    "label": "Transverse du thorax · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1461M"
+    ]
+  },
+  {
+    "id": "FMA46443",
+    "name": "right coccygeus",
+    "label": "Ischio-coccygien · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ2547"
+    ]
+  },
+  {
+    "id": "FMA46444",
+    "name": "left coccygeus",
+    "label": "Ischio-coccygien · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1449M",
+      "FJ2542"
+    ]
+  },
+  {
+    "id": "FMA49048",
+    "name": "right levator palpebrae superioris",
+    "label": "Releveur de la paupière supérieure · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1357"
+    ]
+  },
+  {
+    "id": "FMA49049",
+    "name": "left levator palpebrae superioris",
+    "label": "Releveur de la paupière supérieure · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1306"
+    ]
+  },
+  {
+    "id": "FMA49044",
+    "name": "right superior rectus",
+    "label": "Droit supérieur de l'œil · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1374"
+    ]
+  },
+  {
+    "id": "FMA49045",
+    "name": "left superior rectus",
+    "label": "Droit supérieur de l'œil · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1323"
+    ]
+  },
+  {
+    "id": "FMA49046",
+    "name": "right inferior rectus",
+    "label": "Droit inférieur de l'œil · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1346"
+    ]
+  },
+  {
+    "id": "FMA49047",
+    "name": "left inferior rectus",
+    "label": "Droit inférieur de l'œil · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1295"
+    ]
+  },
+  {
+    "id": "FMA49056",
+    "name": "right medial rectus",
+    "label": "Droit médial de l'œil · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1359"
+    ]
+  },
+  {
+    "id": "FMA49057",
+    "name": "left medial rectus",
+    "label": "Droit médial de l'œil · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1308"
+    ]
+  },
+  {
+    "id": "FMA49054",
+    "name": "right lateral rectus",
+    "label": "Droit latéral de l'œil · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1355"
+    ]
+  },
+  {
+    "id": "FMA49055",
+    "name": "left lateral rectus",
+    "label": "Droit latéral de l'œil · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1304"
+    ]
+  },
+  {
+    "id": "FMA49052",
+    "name": "right superior oblique",
+    "label": "Oblique supérieur de l'œil · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1373"
+    ]
+  },
+  {
+    "id": "FMA49053",
+    "name": "left superior oblique",
+    "label": "Oblique supérieur de l'œil · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1322"
+    ]
+  },
+  {
+    "id": "FMA49050",
+    "name": "right inferior oblique",
+    "label": "Oblique inférieur de l'œil · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ1345"
+    ]
+  },
+  {
+    "id": "FMA49051",
+    "name": "left inferior oblique",
+    "label": "Oblique inférieur de l'œil · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ1294"
+    ]
+  },
+  {
+    "id": "FMA46698",
+    "name": "right genioglossus",
+    "label": "Génioglosse · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ2750"
+    ]
+  },
+  {
+    "id": "FMA46702",
+    "name": "left genioglossus",
+    "label": "Génioglosse · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ2738"
+    ]
+  },
+  {
+    "id": "FMA46703",
+    "name": "right hyoglossus",
+    "label": "Hyoglosse · côté droit",
+    "layer": "muscles",
+    "files": [
+      "FJ2751"
+    ]
+  },
+  {
+    "id": "FMA46704",
+    "name": "left hyoglossus",
+    "label": "Hyoglosse · côté gauche",
+    "layer": "muscles",
+    "files": [
+      "FJ2739"
+    ]
+  },
+  {
+    "id": "FMA3736",
+    "name": "ascending aorta",
+    "label": "Aorte ascendante",
+    "layer": "vessels",
+    "files": [
+      "FJ3413"
+    ]
+  },
+  {
+    "id": "FMA3768",
+    "name": "arch of aorta",
+    "label": "Arc de l'aorte",
+    "layer": "vessels",
+    "files": [
+      "FJ3411"
+    ]
+  },
+  {
+    "id": "FMA3789",
+    "name": "abdominal aorta",
+    "label": "Aorte abdominale",
+    "layer": "vessels",
+    "files": [
+      "FJ1932"
+    ]
+  },
+  {
+    "id": "FMA3784",
+    "name": "descending aorta",
+    "label": "Aorte thoracique descendante",
+    "layer": "vessels",
+    "files": [
+      "FJ1931",
+      "FJ3427"
+    ],
+    "withoutMeshesOfEarlierStructures": 1
+  },
+  {
+    "id": "FMA8612",
+    "name": "pulmonary trunk",
+    "label": "Tronc pulmonaire",
+    "layer": "vessels",
+    "files": [
+      "FJ2966"
+    ]
+  },
+  {
+    "id": "FMA50872",
+    "name": "right pulmonary artery",
+    "label": "Artère pulmonaire droite",
+    "layer": "vessels",
+    "files": [
+      "FJ3019"
+    ],
+    "withoutMeshesOfEarlierStructures": 54
+  },
+  {
+    "id": "FMA50873",
+    "name": "left pulmonary artery",
+    "label": "Artère pulmonaire gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2924"
+    ],
+    "withoutMeshesOfEarlierStructures": 37
+  },
+  {
+    "id": "FMA50542",
+    "name": "basilar artery",
+    "label": "Artère basilaire",
+    "layer": "vessels",
+    "files": [
+      "FJ1656",
+      "FJ1656M",
+      "FJ1661",
+      "FJ1661M",
+      "FJ1672",
+      "FJ1675",
+      "FJ1675M",
+      "FJ1677",
+      "FJ1677M",
+      "FJ1678",
+      "FJ1678M",
+      "FJ1680",
+      "FJ1680M",
+      "FJ1684",
+      "FJ1684M",
+      "FJ1687",
+      "FJ1687M",
+      "FJ1689",
+      "FJ1689M",
+      "FJ1691",
+      "FJ1691M",
+      "FJ1720",
+      "FJ1720M",
+      "FJ1726",
+      "FJ1726M",
+      "FJ1727",
+      "FJ1727M",
+      "FJ1844"
+    ]
+  },
+  {
+    "id": "FMA50454",
+    "name": "cerebral arterial circle",
+    "label": "Cercle artériel du cerveau",
+    "layer": "vessels",
+    "files": [
+      "FJ1655",
+      "FJ1713",
+      "FJ1713M",
+      "FJ1723",
+      "FJ1723M"
+    ]
+  },
+  {
+    "id": "FMA3949",
+    "name": "right internal carotid artery",
+    "label": "Artère carotide interne · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ1654",
+      "FJ1658",
+      "FJ1662",
+      "FJ1663",
+      "FJ1682",
+      "FJ1692",
+      "FJ1695"
+    ],
+    "withoutMeshesOfEarlierStructures": 5
+  },
+  {
+    "id": "FMA4062",
+    "name": "left internal carotid artery",
+    "label": "Artère carotide interne · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ1654M",
+      "FJ1658M",
+      "FJ1682M",
+      "FJ1695M"
+    ],
+    "withoutMeshesOfEarlierStructures": 5
+  },
+  {
+    "id": "FMA3941",
+    "name": "right common carotid artery",
+    "label": "Artère carotide commune · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ3564"
+    ],
+    "withoutMeshesOfEarlierStructures": 12
+  },
+  {
+    "id": "FMA4058",
+    "name": "left common carotid artery",
+    "label": "Artère carotide commune · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ3483"
+    ],
+    "withoutMeshesOfEarlierStructures": 9
+  },
+  {
+    "id": "FMA3958",
+    "name": "right vertebral artery",
+    "label": "Artère vertébrale · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ1657",
+      "FJ1700",
+      "FJ1701",
+      "FJ1702",
+      "FJ1703",
+      "FJ1704",
+      "FJ1705",
+      "FJ1706",
+      "FJ1707",
+      "FJ1708",
+      "FJ1709",
+      "FJ1710",
+      "FJ1711",
+      "FJ1715",
+      "FJ1725"
+    ],
+    "withoutMeshesOfEarlierStructures": 28
+  },
+  {
+    "id": "FMA4066",
+    "name": "left vertebral artery",
+    "label": "Artère vertébrale · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ1700M",
+      "FJ1701M",
+      "FJ1702M",
+      "FJ1703M",
+      "FJ1704M",
+      "FJ1705M",
+      "FJ1706M",
+      "FJ1707M",
+      "FJ1708M",
+      "FJ1709M",
+      "FJ1710M",
+      "FJ1711M",
+      "FJ1715M",
+      "FJ1725M"
+    ],
+    "withoutMeshesOfEarlierStructures": 29
+  },
+  {
+    "id": "FMA22733",
+    "name": "right radial artery",
+    "label": "Artère radiale · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2283",
+      "FJ2294",
+      "FJ2295"
+    ]
+  },
+  {
+    "id": "FMA22734",
+    "name": "left radial artery",
+    "label": "Artère radiale · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2231",
+      "FJ2242",
+      "FJ2243"
+    ]
+  },
+  {
+    "id": "FMA22797",
+    "name": "right ulnar artery",
+    "label": "Artère ulnaire · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2266",
+      "FJ2275",
+      "FJ2288",
+      "FJ2293",
+      "FJ2310",
+      "FJ2311"
+    ]
+  },
+  {
+    "id": "FMA22798",
+    "name": "left ulnar artery",
+    "label": "Artère ulnaire · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2214",
+      "FJ2223",
+      "FJ2236",
+      "FJ2241",
+      "FJ2258",
+      "FJ2259"
+    ]
+  },
+  {
+    "id": "FMA22691",
+    "name": "right brachial artery",
+    "label": "Artère brachiale · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2271"
+    ]
+  },
+  {
+    "id": "FMA22692",
+    "name": "left brachial artery",
+    "label": "Artère brachiale · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2219"
+    ]
+  },
+  {
+    "id": "FMA22655",
+    "name": "right axillary artery",
+    "label": "Artère axillaire · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2268"
+    ]
+  },
+  {
+    "id": "FMA22656",
+    "name": "left axillary artery",
+    "label": "Artère axillaire · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2216"
+    ]
+  },
+  {
+    "id": "FMA3953",
+    "name": "right subclavian artery",
+    "label": "Artère subclavière · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ1935",
+      "FJ1936",
+      "FJ1937",
+      "FJ1938",
+      "FJ1969",
+      "FJ2209",
+      "FJ2263",
+      "FJ2264",
+      "FJ2267",
+      "FJ2273",
+      "FJ2276",
+      "FJ2277",
+      "FJ2278",
+      "FJ2282",
+      "FJ2284",
+      "FJ2291",
+      "FJ2292",
+      "FJ2298",
+      "FJ2303",
+      "FJ2304",
+      "FJ2305",
+      "FJ2307",
+      "FJ2308",
+      "FJ2309",
+      "FJ2361",
+      "FJ2373",
+      "FJ3579"
+    ],
+    "withoutMeshesOfEarlierStructures": 52
+  },
+  {
+    "id": "FMA4694",
+    "name": "left subclavian artery",
+    "label": "Artère subclavière · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ1970",
+      "FJ1971",
+      "FJ1972",
+      "FJ1976",
+      "FJ1979",
+      "FJ2210",
+      "FJ2211",
+      "FJ2212",
+      "FJ2215",
+      "FJ2221",
+      "FJ2224",
+      "FJ2225",
+      "FJ2226",
+      "FJ2230",
+      "FJ2232",
+      "FJ2239",
+      "FJ2240",
+      "FJ2246",
+      "FJ2251",
+      "FJ2252",
+      "FJ2253",
+      "FJ2255",
+      "FJ2256",
+      "FJ2257",
+      "FJ2330",
+      "FJ2374",
+      "FJ3479"
+    ],
+    "withoutMeshesOfEarlierStructures": 52
+  },
+  {
+    "id": "FMA14771",
+    "name": "common hepatic artery",
+    "label": "Artère hépatique commune",
+    "layer": "vessels",
+    "files": [
+      "FJ3078",
+      "FJ3432",
+      "FJ3594"
+    ],
+    "withoutMeshesOfEarlierStructures": 16
+  },
+  {
+    "id": "FMA14773",
+    "name": "splenic artery",
+    "label": "Artère splénique",
+    "layer": "vessels",
+    "files": [
+      "FJ2562",
+      "FJ3420",
+      "FJ3544",
+      "FJ3640"
+    ]
+  },
+  {
+    "id": "FMA14812",
+    "name": "celiac trunk",
+    "label": "Tronc cœliaque",
+    "layer": "vessels",
+    "files": [
+      "FJ3421"
+    ]
+  },
+  {
+    "id": "FMA14749",
+    "name": "superior mesenteric artery",
+    "label": "Artère mésentérique supérieure",
+    "layer": "vessels",
+    "files": [
+      "FJ1928",
+      "FJ2011",
+      "FJ2025",
+      "FJ2034",
+      "FJ3406",
+      "FJ3410",
+      "FJ3414",
+      "FJ3437",
+      "FJ3439",
+      "FJ3446",
+      "FJ3542",
+      "FJ3553",
+      "FJ3590",
+      "FJ3644"
+    ]
+  },
+  {
+    "id": "FMA14750",
+    "name": "inferior mesenteric artery",
+    "label": "Artère mésentérique inférieure",
+    "layer": "vessels",
+    "files": [
+      "FJ3442",
+      "FJ3494",
+      "FJ3534",
+      "FJ3638",
+      "FJ3656"
+    ]
+  },
+  {
+    "id": "FMA14752",
+    "name": "right renal artery",
+    "label": "Artère rénale · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2038",
+      "FJ3576",
+      "FJ3581",
+      "FJ3582",
+      "FJ3584"
+    ]
+  },
+  {
+    "id": "FMA14753",
+    "name": "left renal artery",
+    "label": "Artère rénale · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2046",
+      "FJ3467",
+      "FJ3476",
+      "FJ3481"
+    ]
+  },
+  {
+    "id": "FMA43896",
+    "name": "right anterior tibial artery",
+    "label": "Artère tibiale antérieure · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2055",
+      "FJ2130",
+      "FJ2133",
+      "FJ2163"
+    ]
+  },
+  {
+    "id": "FMA43897",
+    "name": "left anterior tibial artery",
+    "label": "Artère tibiale antérieure · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2065",
+      "FJ2067",
+      "FJ2073",
+      "FJ2081"
+    ]
+  },
+  {
+    "id": "FMA43898",
+    "name": "right posterior tibial artery",
+    "label": "Artère tibiale postérieure · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2159",
+      "FJ2164",
+      "FJ2169",
+      "FJ2172",
+      "FJ2179"
+    ]
+  },
+  {
+    "id": "FMA43899",
+    "name": "left posterior tibial artery",
+    "label": "Artère tibiale postérieure · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2079",
+      "FJ2082",
+      "FJ2085",
+      "FJ2087",
+      "FJ2089"
+    ]
+  },
+  {
+    "id": "FMA77380",
+    "name": "right popliteal artery",
+    "label": "Artère poplitée · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2170"
+    ]
+  },
+  {
+    "id": "FMA77381",
+    "name": "left popliteal artery",
+    "label": "Artère poplitée · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2086"
+    ]
+  },
+  {
+    "id": "FMA70249",
+    "name": "right femoral artery",
+    "label": "Artère fémorale · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2137",
+      "FJ2143",
+      "FJ2158",
+      "FJ3614"
+    ]
+  },
+  {
+    "id": "FMA70250",
+    "name": "left femoral artery",
+    "label": "Artère fémorale · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2069",
+      "FJ2074",
+      "FJ2078",
+      "FJ3529"
+    ]
+  },
+  {
+    "id": "FMA18806",
+    "name": "right external iliac artery",
+    "label": "Artère iliaque externe · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ3567",
+      "FJ3604"
+    ],
+    "withoutMeshesOfEarlierStructures": 14
+  },
+  {
+    "id": "FMA18807",
+    "name": "left external iliac artery",
+    "label": "Artère iliaque externe · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ3466",
+      "FJ3511"
+    ],
+    "withoutMeshesOfEarlierStructures": 14
+  },
+  {
+    "id": "FMA18809",
+    "name": "right internal iliac artery",
+    "label": "Artère iliaque interne · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ3569"
+    ]
+  },
+  {
+    "id": "FMA18810",
+    "name": "left internal iliac artery",
+    "label": "Artère iliaque interne · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ3468"
+    ]
+  },
+  {
+    "id": "FMA14765",
+    "name": "right common iliac artery",
+    "label": "Artère iliaque commune · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ3565"
+    ],
+    "withoutMeshesOfEarlierStructures": 17
+  },
+  {
+    "id": "FMA14766",
+    "name": "left common iliac artery",
+    "label": "Artère iliaque commune · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ3464"
+    ],
+    "withoutMeshesOfEarlierStructures": 17
+  },
+  {
+    "id": "FMA4754",
+    "name": "right internal jugular vein",
+    "label": "Veine jugulaire interne · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ3585"
+    ]
+  },
+  {
+    "id": "FMA4762",
+    "name": "left internal jugular vein",
+    "label": "Veine jugulaire interne · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ3485"
+    ]
+  },
+  {
+    "id": "FMA13325",
+    "name": "right cephalic vein",
+    "label": "Veine céphalique · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2272"
+    ]
+  },
+  {
+    "id": "FMA13326",
+    "name": "left cephalic vein",
+    "label": "Veine céphalique · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2220"
+    ]
+  },
+  {
+    "id": "FMA22909",
+    "name": "right basilic vein",
+    "label": "Veine basilique · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2270"
+    ]
+  },
+  {
+    "id": "FMA22910",
+    "name": "left basilic vein",
+    "label": "Veine basilique · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2218"
+    ]
+  },
+  {
+    "id": "FMA13330",
+    "name": "right axillary vein",
+    "label": "Veine axillaire · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2269"
+    ]
+  },
+  {
+    "id": "FMA13331",
+    "name": "left axillary vein",
+    "label": "Veine axillaire · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2217"
+    ]
+  },
+  {
+    "id": "FMA4755",
+    "name": "right subclavian vein",
+    "label": "Veine subclavière · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ3587"
+    ]
+  },
+  {
+    "id": "FMA4763",
+    "name": "left subclavian vein",
+    "label": "Veine subclavière · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ3486"
+    ]
+  },
+  {
+    "id": "FMA4751",
+    "name": "right brachiocephalic vein",
+    "label": "Veine brachiocéphalique · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ1993",
+      "FJ3583"
+    ],
+    "withoutMeshesOfEarlierStructures": 2
+  },
+  {
+    "id": "FMA4761",
+    "name": "left brachiocephalic vein",
+    "label": "Veine brachiocéphalique · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ3482"
+    ]
+  },
+  {
+    "id": "FMA4720",
+    "name": "superior vena cava",
+    "label": "Veine cave supérieure",
+    "layer": "vessels",
+    "files": [
+      "FJ3645"
+    ]
+  },
+  {
+    "id": "FMA4838",
+    "name": "azygos vein",
+    "label": "Veine azygos",
+    "layer": "vessels",
+    "files": [
+      "FJ3416"
+    ]
+  },
+  {
+    "id": "FMA14340",
+    "name": "middle hepatic vein",
+    "label": "Veine hépatique intermédiaire",
+    "layer": "vessels",
+    "files": [
+      "FJ2414"
+    ]
+  },
+  {
+    "id": "FMA14335",
+    "name": "right renal vein",
+    "label": "Veine rénale · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ3577",
+      "FJ3578"
+    ]
+  },
+  {
+    "id": "FMA14336",
+    "name": "left renal vein",
+    "label": "Veine rénale · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ3477",
+      "FJ3478"
+    ]
+  },
+  {
+    "id": "FMA21379",
+    "name": "right great saphenous vein",
+    "label": "Grande veine saphène · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2145"
+    ]
+  },
+  {
+    "id": "FMA21380",
+    "name": "left great saphenous vein",
+    "label": "Grande veine saphène · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2103"
+    ]
+  },
+  {
+    "id": "FMA21188",
+    "name": "right femoral vein",
+    "label": "Veine fémorale · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ2144"
+    ]
+  },
+  {
+    "id": "FMA21189",
+    "name": "left femoral vein",
+    "label": "Veine fémorale · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2102"
+    ]
+  },
+  {
+    "id": "FMA18885",
+    "name": "right external iliac vein",
+    "label": "Veine iliaque externe · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ3568"
+    ]
+  },
+  {
+    "id": "FMA18886",
+    "name": "left external iliac vein",
+    "label": "Veine iliaque externe · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ3484",
+      "FJ3522",
+      "FJ3523",
+      "FJ3524"
+    ]
+  },
+  {
+    "id": "FMA21387",
+    "name": "right common iliac vein",
+    "label": "Veine iliaque commune · côté droit",
+    "layer": "vessels",
+    "files": [
+      "FJ3566"
+    ]
+  },
+  {
+    "id": "FMA21388",
+    "name": "left common iliac vein",
+    "label": "Veine iliaque commune · côté gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ3465"
+    ]
+  },
+  {
+    "id": "FMA10951",
+    "name": "inferior vena cava",
+    "label": "Veine cave inférieure",
+    "layer": "vessels",
+    "files": [
+      "FJ3441",
+      "FJ3659"
+    ]
+  },
+  {
+    "id": "FMA14331",
+    "name": "splenic vein",
+    "label": "Veine splénique",
+    "layer": "vessels",
+    "files": [
+      "FJ3641"
+    ]
+  },
+  {
+    "id": "FMA14332",
+    "name": "superior mesenteric vein",
+    "label": "Veine mésentérique supérieure",
+    "layer": "vessels",
+    "files": [
+      "FJ3647"
+    ]
+  },
+  {
+    "id": "FMA50735",
+    "name": "hepatic portal vein",
+    "label": "Veine porte hépatique",
+    "layer": "vessels",
+    "files": [
+      "FJ1853"
+    ],
+    "withoutMeshesOfEarlierStructures": 17
+  },
+  {
+    "id": "FMA49914",
+    "name": "right superior pulmonary vein",
+    "label": "Veine pulmonaire supérieure droite",
+    "layer": "vessels",
+    "files": [
+      "FJ3020"
+    ],
+    "withoutMeshesOfEarlierStructures": 26
+  },
+  {
+    "id": "FMA49916",
+    "name": "left superior pulmonary vein",
+    "label": "Veine pulmonaire supérieure gauche",
+    "layer": "vessels",
+    "files": [
+      "FJ2925",
+      "FJ2933"
+    ],
+    "withoutMeshesOfEarlierStructures": 24
+  }
+]

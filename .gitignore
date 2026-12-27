@@ -1,0 +1,8 @@
+scripts/data/
+scripts/1-modeles/source/cache/
+scripts/1-modeles/source/*.bin
+scripts/1-modeles/source/z-anatomy/*.fbx
+scripts/1-modeles/models/*
+!scripts/1-modeles/models/.gitkeep
+__pycache__/
+.DS_Store
